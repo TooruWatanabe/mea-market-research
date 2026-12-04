@@ -2,7 +2,15 @@
 
 A commercial vehicle market intelligence portfolio project for the Middle East and Africa. The pipeline prepares market indicators and shipment trends for comparison in Tableau. Analysts can use those comparisons to support demand forecast validation and production planning.
 
-## Open the demonstration in Tableau
+## Tableau dashboard
+
+The demonstration uses fictional shipments, economic indicators, exchange rates, and oil prices to illustrate how an analyst can compare market trends across countries and years.
+
+![Tableau dashboard showing synthetic shipments, economic indicators, exchange rates, and oil prices](docs/images/tableau-dashboard.png)
+
+*Tableau dashboard export. Synthetic data for demonstration only.*
+
+### Reproduce the demonstration
 
 Connect Tableau to the CSV files in `data/sample/`. All values are fictional, including the indicators, exchange rates, and oil prices. The samples use public country, currency, and series identifiers as schema examples. The shipment generator uses a fixed seed and runs independently of company data.
 
@@ -13,7 +21,7 @@ Connect Tableau to the CSV files in `data/sample/`. All values are fictional, in
 | `synthetic_fx.csv` | Country and month | Plot local currency units per USD by currency pair. |
 | `synthetic_oil.csv` | Benchmark and month | Plot USD per barrel by benchmark. Use Brent (`RBRTE`) and WTI (`RWTC`) as series labels. |
 
-Use separate data sources and sheets for each grain. For a country and year comparison, aggregate shipments across models first and filter indicators to the relevant metric. Link country filters by ISO3 where applicable. Oil is a global series. Treat monthly dates as month-start labels and keep missing observations blank. Label fictional views and exports **Synthetic data**. The Tableau workbook and screenshots are future deliverables.
+Use separate data sources and sheets for each grain. For a country and year comparison, aggregate shipments across models first and filter indicators to the relevant metric. Link country filters by ISO3 where applicable. Oil is a global series. Treat monthly dates as month-start labels and keep missing observations blank. Label fictional views and exports **Synthetic data**. The repository provides the source CSVs for recreating the views in Tableau.
 
 Regenerate the samples with Python 3.11 or later:
 
