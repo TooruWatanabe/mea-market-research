@@ -1,0 +1,601 @@
+country_iso3,country_name,year,indicator,value,data_status
+SAU,Saudi Arabia,2016,population,57743576,synthetic
+SAU,Saudi Arabia,2016,gdp_current_usd,310424593213,synthetic
+SAU,Saudi Arabia,2016,gdp_growth_pct,4.41,synthetic
+SAU,Saudi Arabia,2016,gdp_percap_usd,5375.92,synthetic
+SAU,Saudi Arabia,2016,inflation_cpi_pct,0.12,synthetic
+SAU,Saudi Arabia,2016,exports_pct_gdp,29.46,synthetic
+SAU,Saudi Arabia,2017,population,59203419,synthetic
+SAU,Saudi Arabia,2017,gdp_current_usd,324432201582,synthetic
+SAU,Saudi Arabia,2017,gdp_growth_pct,0.59,synthetic
+SAU,Saudi Arabia,2017,gdp_percap_usd,5479.96,synthetic
+SAU,Saudi Arabia,2017,inflation_cpi_pct,5.6,synthetic
+SAU,Saudi Arabia,2017,exports_pct_gdp,11.41,synthetic
+SAU,Saudi Arabia,2018,population,60630887,synthetic
+SAU,Saudi Arabia,2018,gdp_current_usd,317880572252,synthetic
+SAU,Saudi Arabia,2018,gdp_growth_pct,-3.08,synthetic
+SAU,Saudi Arabia,2018,gdp_percap_usd,5242.88,synthetic
+SAU,Saudi Arabia,2018,inflation_cpi_pct,9.78,synthetic
+SAU,Saudi Arabia,2018,exports_pct_gdp,14.62,synthetic
+SAU,Saudi Arabia,2019,population,61667827,synthetic
+SAU,Saudi Arabia,2019,gdp_current_usd,343927403407,synthetic
+SAU,Saudi Arabia,2019,gdp_growth_pct,3.42,synthetic
+SAU,Saudi Arabia,2019,gdp_percap_usd,5577.1,synthetic
+SAU,Saudi Arabia,2019,inflation_cpi_pct,11.65,synthetic
+SAU,Saudi Arabia,2019,exports_pct_gdp,14.75,synthetic
+SAU,Saudi Arabia,2020,population,62603002,synthetic
+SAU,Saudi Arabia,2020,gdp_current_usd,363877323892,synthetic
+SAU,Saudi Arabia,2020,gdp_growth_pct,-0.07,synthetic
+SAU,Saudi Arabia,2020,gdp_percap_usd,5812.46,synthetic
+SAU,Saudi Arabia,2020,inflation_cpi_pct,11.58,synthetic
+SAU,Saudi Arabia,2020,exports_pct_gdp,38.63,synthetic
+SAU,Saudi Arabia,2021,population,63632639,synthetic
+SAU,Saudi Arabia,2021,gdp_current_usd,398326513912,synthetic
+SAU,Saudi Arabia,2021,gdp_growth_pct,-4.78,synthetic
+SAU,Saudi Arabia,2021,gdp_percap_usd,6259.78,synthetic
+SAU,Saudi Arabia,2021,inflation_cpi_pct,4.25,synthetic
+SAU,Saudi Arabia,2021,exports_pct_gdp,34.07,synthetic
+SAU,Saudi Arabia,2022,population,64232930,synthetic
+SAU,Saudi Arabia,2022,gdp_current_usd,380946808602,synthetic
+SAU,Saudi Arabia,2022,gdp_growth_pct,3.53,synthetic
+SAU,Saudi Arabia,2022,gdp_percap_usd,5930.71,synthetic
+SAU,Saudi Arabia,2022,inflation_cpi_pct,7.23,synthetic
+SAU,Saudi Arabia,2022,exports_pct_gdp,16.93,synthetic
+SAU,Saudi Arabia,2023,population,65070031,synthetic
+SAU,Saudi Arabia,2023,gdp_current_usd,370807399496,synthetic
+SAU,Saudi Arabia,2023,gdp_growth_pct,3.23,synthetic
+SAU,Saudi Arabia,2023,gdp_percap_usd,5698.59,synthetic
+SAU,Saudi Arabia,2023,inflation_cpi_pct,12.73,synthetic
+SAU,Saudi Arabia,2023,exports_pct_gdp,54.21,synthetic
+SAU,Saudi Arabia,2024,population,66929298,synthetic
+SAU,Saudi Arabia,2024,gdp_current_usd,361277877007,synthetic
+SAU,Saudi Arabia,2024,gdp_growth_pct,4.73,synthetic
+SAU,Saudi Arabia,2024,gdp_percap_usd,5397.9,synthetic
+SAU,Saudi Arabia,2024,inflation_cpi_pct,4.42,synthetic
+SAU,Saudi Arabia,2024,exports_pct_gdp,59.93,synthetic
+SAU,Saudi Arabia,2025,population,68616288,synthetic
+SAU,Saudi Arabia,2025,gdp_current_usd,357978636767,synthetic
+SAU,Saudi Arabia,2025,gdp_growth_pct,2.55,synthetic
+SAU,Saudi Arabia,2025,gdp_percap_usd,5217.11,synthetic
+SAU,Saudi Arabia,2025,inflation_cpi_pct,7.03,synthetic
+SAU,Saudi Arabia,2025,exports_pct_gdp,37.29,synthetic
+ARE,United Arab Emirates,2016,population,8008786,synthetic
+ARE,United Arab Emirates,2016,gdp_current_usd,56636744506,synthetic
+ARE,United Arab Emirates,2016,gdp_growth_pct,4.59,synthetic
+ARE,United Arab Emirates,2016,gdp_percap_usd,7071.83,synthetic
+ARE,United Arab Emirates,2016,inflation_cpi_pct,3.35,synthetic
+ARE,United Arab Emirates,2016,exports_pct_gdp,57.31,synthetic
+ARE,United Arab Emirates,2017,population,8080731,synthetic
+ARE,United Arab Emirates,2017,gdp_current_usd,59630874057,synthetic
+ARE,United Arab Emirates,2017,gdp_growth_pct,-2.37,synthetic
+ARE,United Arab Emirates,2017,gdp_percap_usd,7379.39,synthetic
+ARE,United Arab Emirates,2017,inflation_cpi_pct,4.53,synthetic
+ARE,United Arab Emirates,2017,exports_pct_gdp,48.57,synthetic
+ARE,United Arab Emirates,2018,population,8123005,synthetic
+ARE,United Arab Emirates,2018,gdp_current_usd,60448549420,synthetic
+ARE,United Arab Emirates,2018,gdp_growth_pct,-2.88,synthetic
+ARE,United Arab Emirates,2018,gdp_percap_usd,7441.65,synthetic
+ARE,United Arab Emirates,2018,inflation_cpi_pct,-0.38,synthetic
+ARE,United Arab Emirates,2018,exports_pct_gdp,26.13,synthetic
+ARE,United Arab Emirates,2019,population,8252238,synthetic
+ARE,United Arab Emirates,2019,gdp_current_usd,58363835392,synthetic
+ARE,United Arab Emirates,2019,gdp_growth_pct,6.26,synthetic
+ARE,United Arab Emirates,2019,gdp_percap_usd,7072.49,synthetic
+ARE,United Arab Emirates,2019,inflation_cpi_pct,7.65,synthetic
+ARE,United Arab Emirates,2019,exports_pct_gdp,17.85,synthetic
+ARE,United Arab Emirates,2020,population,8428598,synthetic
+ARE,United Arab Emirates,2020,gdp_current_usd,62766397435,synthetic
+ARE,United Arab Emirates,2020,gdp_growth_pct,-1.85,synthetic
+ARE,United Arab Emirates,2020,gdp_percap_usd,7446.84,synthetic
+ARE,United Arab Emirates,2020,inflation_cpi_pct,1.81,synthetic
+ARE,United Arab Emirates,2020,exports_pct_gdp,53.73,synthetic
+ARE,United Arab Emirates,2021,population,8644548,synthetic
+ARE,United Arab Emirates,2021,gdp_current_usd,66889557467,synthetic
+ARE,United Arab Emirates,2021,gdp_growth_pct,3.58,synthetic
+ARE,United Arab Emirates,2021,gdp_percap_usd,7737.77,synthetic
+ARE,United Arab Emirates,2021,inflation_cpi_pct,2.46,synthetic
+ARE,United Arab Emirates,2021,exports_pct_gdp,51.53,synthetic
+ARE,United Arab Emirates,2022,population,8694379,synthetic
+ARE,United Arab Emirates,2022,gdp_current_usd,67087576055,synthetic
+ARE,United Arab Emirates,2022,gdp_growth_pct,2.9,synthetic
+ARE,United Arab Emirates,2022,gdp_percap_usd,7716.2,synthetic
+ARE,United Arab Emirates,2022,inflation_cpi_pct,9.92,synthetic
+ARE,United Arab Emirates,2022,exports_pct_gdp,10.02,synthetic
+ARE,United Arab Emirates,2023,population,8770256,synthetic
+ARE,United Arab Emirates,2023,gdp_current_usd,64602266176,synthetic
+ARE,United Arab Emirates,2023,gdp_growth_pct,3.57,synthetic
+ARE,United Arab Emirates,2023,gdp_percap_usd,7366.06,synthetic
+ARE,United Arab Emirates,2023,inflation_cpi_pct,11.7,synthetic
+ARE,United Arab Emirates,2023,exports_pct_gdp,16.32,synthetic
+ARE,United Arab Emirates,2024,population,8987336,synthetic
+ARE,United Arab Emirates,2024,gdp_current_usd,67750072244,synthetic
+ARE,United Arab Emirates,2024,gdp_growth_pct,3.57,synthetic
+ARE,United Arab Emirates,2024,gdp_percap_usd,7538.39,synthetic
+ARE,United Arab Emirates,2024,inflation_cpi_pct,13.14,synthetic
+ARE,United Arab Emirates,2024,exports_pct_gdp,53.47,synthetic
+ARE,United Arab Emirates,2025,population,9094499,synthetic
+ARE,United Arab Emirates,2025,gdp_current_usd,72398144205,synthetic
+ARE,United Arab Emirates,2025,gdp_growth_pct,5.88,synthetic
+ARE,United Arab Emirates,2025,gdp_percap_usd,7960.65,synthetic
+ARE,United Arab Emirates,2025,inflation_cpi_pct,3.55,synthetic
+ARE,United Arab Emirates,2025,exports_pct_gdp,52.47,synthetic
+OMN,Oman,2016,population,22448428,synthetic
+OMN,Oman,2016,gdp_current_usd,393270211479,synthetic
+OMN,Oman,2016,gdp_growth_pct,1.93,synthetic
+OMN,Oman,2016,gdp_percap_usd,17518.83,synthetic
+OMN,Oman,2016,inflation_cpi_pct,4.79,synthetic
+OMN,Oman,2016,exports_pct_gdp,25.25,synthetic
+OMN,Oman,2017,population,23004821,synthetic
+OMN,Oman,2017,gdp_current_usd,430276799426,synthetic
+OMN,Oman,2017,gdp_growth_pct,-2.34,synthetic
+OMN,Oman,2017,gdp_percap_usd,18703.77,synthetic
+OMN,Oman,2017,inflation_cpi_pct,6.92,synthetic
+OMN,Oman,2017,exports_pct_gdp,47.05,synthetic
+OMN,Oman,2018,population,23393023,synthetic
+OMN,Oman,2018,gdp_current_usd,452173520051,synthetic
+OMN,Oman,2018,gdp_growth_pct,0.88,synthetic
+OMN,Oman,2018,gdp_percap_usd,19329.42,synthetic
+OMN,Oman,2018,inflation_cpi_pct,5.31,synthetic
+OMN,Oman,2018,exports_pct_gdp,27.55,synthetic
+OMN,Oman,2019,population,24048973,synthetic
+OMN,Oman,2019,gdp_current_usd,497422087278,synthetic
+OMN,Oman,2019,gdp_growth_pct,7.83,synthetic
+OMN,Oman,2019,gdp_percap_usd,20683.71,synthetic
+OMN,Oman,2019,inflation_cpi_pct,4.48,synthetic
+OMN,Oman,2019,exports_pct_gdp,10.07,synthetic
+OMN,Oman,2020,population,24611675,synthetic
+OMN,Oman,2020,gdp_current_usd,487332340210,synthetic
+OMN,Oman,2020,gdp_growth_pct,1.39,synthetic
+OMN,Oman,2020,gdp_percap_usd,19800.86,synthetic
+OMN,Oman,2020,inflation_cpi_pct,4.97,synthetic
+OMN,Oman,2020,exports_pct_gdp,35.96,synthetic
+OMN,Oman,2021,population,25187830,synthetic
+OMN,Oman,2021,gdp_current_usd,513213411217,synthetic
+OMN,Oman,2021,gdp_growth_pct,7.52,synthetic
+OMN,Oman,2021,gdp_percap_usd,20375.45,synthetic
+OMN,Oman,2021,inflation_cpi_pct,9.5,synthetic
+OMN,Oman,2021,exports_pct_gdp,12.64,synthetic
+OMN,Oman,2022,population,25496982,synthetic
+OMN,Oman,2022,gdp_current_usd,508304768911,synthetic
+OMN,Oman,2022,gdp_growth_pct,-4.23,synthetic
+OMN,Oman,2022,gdp_percap_usd,19935.88,synthetic
+OMN,Oman,2022,inflation_cpi_pct,1.49,synthetic
+OMN,Oman,2022,exports_pct_gdp,33.07,synthetic
+OMN,Oman,2023,population,26242596,synthetic
+OMN,Oman,2023,gdp_current_usd,517169088190,synthetic
+OMN,Oman,2023,gdp_growth_pct,0.4,synthetic
+OMN,Oman,2023,gdp_percap_usd,19707.24,synthetic
+OMN,Oman,2023,inflation_cpi_pct,5.8,synthetic
+OMN,Oman,2023,exports_pct_gdp,56.92,synthetic
+OMN,Oman,2024,population,26852717,synthetic
+OMN,Oman,2024,gdp_current_usd,542427125124,synthetic
+OMN,Oman,2024,gdp_growth_pct,-2.61,synthetic
+OMN,Oman,2024,gdp_percap_usd,20200.08,synthetic
+OMN,Oman,2024,inflation_cpi_pct,0.44,synthetic
+OMN,Oman,2024,exports_pct_gdp,55.05,synthetic
+OMN,Oman,2025,population,27138245,synthetic
+OMN,Oman,2025,gdp_current_usd,551462307347,synthetic
+OMN,Oman,2025,gdp_growth_pct,-0.46,synthetic
+OMN,Oman,2025,gdp_percap_usd,20320.49,synthetic
+OMN,Oman,2025,inflation_cpi_pct,7.67,synthetic
+OMN,Oman,2025,exports_pct_gdp,31.41,synthetic
+KEN,Kenya,2016,population,40353154,synthetic
+KEN,Kenya,2016,gdp_current_usd,615321751951,synthetic
+KEN,Kenya,2016,gdp_growth_pct,6.11,synthetic
+KEN,Kenya,2016,gdp_percap_usd,15248.42,synthetic
+KEN,Kenya,2016,inflation_cpi_pct,7.85,synthetic
+KEN,Kenya,2016,exports_pct_gdp,22.78,synthetic
+KEN,Kenya,2017,population,41515350,synthetic
+KEN,Kenya,2017,gdp_current_usd,641576369114,synthetic
+KEN,Kenya,2017,gdp_growth_pct,1.19,synthetic
+KEN,Kenya,2017,gdp_percap_usd,15453.96,synthetic
+KEN,Kenya,2017,inflation_cpi_pct,6.2,synthetic
+KEN,Kenya,2017,exports_pct_gdp,41.31,synthetic
+KEN,Kenya,2018,population,41856862,synthetic
+KEN,Kenya,2018,gdp_current_usd,609092041570,synthetic
+KEN,Kenya,2018,gdp_growth_pct,4.54,synthetic
+KEN,Kenya,2018,gdp_percap_usd,14551.78,synthetic
+KEN,Kenya,2018,inflation_cpi_pct,-0.6,synthetic
+KEN,Kenya,2018,exports_pct_gdp,13.38,synthetic
+KEN,Kenya,2019,population,42358197,synthetic
+KEN,Kenya,2019,gdp_current_usd,662987261075,synthetic
+KEN,Kenya,2019,gdp_growth_pct,-3.52,synthetic
+KEN,Kenya,2019,gdp_percap_usd,15651.92,synthetic
+KEN,Kenya,2019,inflation_cpi_pct,1.12,synthetic
+KEN,Kenya,2019,exports_pct_gdp,59.9,synthetic
+KEN,Kenya,2020,population,43567822,synthetic
+KEN,Kenya,2020,gdp_current_usd,706373348536,synthetic
+KEN,Kenya,2020,gdp_growth_pct,3.73,synthetic
+KEN,Kenya,2020,gdp_percap_usd,16213.19,synthetic
+KEN,Kenya,2020,inflation_cpi_pct,0.61,synthetic
+KEN,Kenya,2020,exports_pct_gdp,38.77,synthetic
+KEN,Kenya,2021,population,44248296,synthetic
+KEN,Kenya,2021,gdp_current_usd,701762406166,synthetic
+KEN,Kenya,2021,gdp_growth_pct,7.46,synthetic
+KEN,Kenya,2021,gdp_percap_usd,15859.65,synthetic
+KEN,Kenya,2021,inflation_cpi_pct,-0.79,synthetic
+KEN,Kenya,2021,exports_pct_gdp,22.88,synthetic
+KEN,Kenya,2022,population,44625097,synthetic
+KEN,Kenya,2022,gdp_current_usd,688278461087,synthetic
+KEN,Kenya,2022,gdp_growth_pct,1.21,synthetic
+KEN,Kenya,2022,gdp_percap_usd,15423.57,synthetic
+KEN,Kenya,2022,inflation_cpi_pct,3.74,synthetic
+KEN,Kenya,2022,exports_pct_gdp,57.63,synthetic
+KEN,Kenya,2023,population,45568753,synthetic
+KEN,Kenya,2023,gdp_current_usd,685684350340,synthetic
+KEN,Kenya,2023,gdp_growth_pct,1.54,synthetic
+KEN,Kenya,2023,gdp_percap_usd,15047.25,synthetic
+KEN,Kenya,2023,inflation_cpi_pct,10.28,synthetic
+KEN,Kenya,2023,exports_pct_gdp,29.66,synthetic
+KEN,Kenya,2024,population,46304420,synthetic
+KEN,Kenya,2024,gdp_current_usd,681887255767,synthetic
+KEN,Kenya,2024,gdp_growth_pct,1.28,synthetic
+KEN,Kenya,2024,gdp_percap_usd,14726.18,synthetic
+KEN,Kenya,2024,inflation_cpi_pct,0.81,synthetic
+KEN,Kenya,2024,exports_pct_gdp,34.76,synthetic
+KEN,Kenya,2025,population,47460699,synthetic
+KEN,Kenya,2025,gdp_current_usd,663694782239,synthetic
+KEN,Kenya,2025,gdp_growth_pct,-2.26,synthetic
+KEN,Kenya,2025,gdp_percap_usd,13984.09,synthetic
+KEN,Kenya,2025,inflation_cpi_pct,13.89,synthetic
+KEN,Kenya,2025,exports_pct_gdp,49.45,synthetic
+ZAF,South Africa,2016,population,35844632,synthetic
+ZAF,South Africa,2016,gdp_current_usd,524912173821,synthetic
+ZAF,South Africa,2016,gdp_growth_pct,3.81,synthetic
+ZAF,South Africa,2016,gdp_percap_usd,14644.09,synthetic
+ZAF,South Africa,2016,inflation_cpi_pct,4.54,synthetic
+ZAF,South Africa,2016,exports_pct_gdp,51.22,synthetic
+ZAF,South Africa,2017,population,36027635,synthetic
+ZAF,South Africa,2017,gdp_current_usd,507542804514,synthetic
+ZAF,South Africa,2017,gdp_growth_pct,6.14,synthetic
+ZAF,South Africa,2017,gdp_percap_usd,14087.6,synthetic
+ZAF,South Africa,2017,inflation_cpi_pct,11.58,synthetic
+ZAF,South Africa,2017,exports_pct_gdp,32.51,synthetic
+ZAF,South Africa,2018,population,37094916,synthetic
+ZAF,South Africa,2018,gdp_current_usd,531949295296,synthetic
+ZAF,South Africa,2018,gdp_growth_pct,-3.41,synthetic
+ZAF,South Africa,2018,gdp_percap_usd,14340.22,synthetic
+ZAF,South Africa,2018,inflation_cpi_pct,-0.08,synthetic
+ZAF,South Africa,2018,exports_pct_gdp,55.82,synthetic
+ZAF,South Africa,2019,population,37318967,synthetic
+ZAF,South Africa,2019,gdp_current_usd,566263690217,synthetic
+ZAF,South Africa,2019,gdp_growth_pct,3.23,synthetic
+ZAF,South Africa,2019,gdp_percap_usd,15173.62,synthetic
+ZAF,South Africa,2019,inflation_cpi_pct,11.3,synthetic
+ZAF,South Africa,2019,exports_pct_gdp,44.92,synthetic
+ZAF,South Africa,2020,population,37979288,synthetic
+ZAF,South Africa,2020,gdp_current_usd,547522858123,synthetic
+ZAF,South Africa,2020,gdp_growth_pct,4.96,synthetic
+ZAF,South Africa,2020,gdp_percap_usd,14416.35,synthetic
+ZAF,South Africa,2020,inflation_cpi_pct,13.13,synthetic
+ZAF,South Africa,2020,exports_pct_gdp,53.55,synthetic
+ZAF,South Africa,2021,population,38836590,synthetic
+ZAF,South Africa,2021,gdp_current_usd,533695809634,synthetic
+ZAF,South Africa,2021,gdp_growth_pct,4.55,synthetic
+ZAF,South Africa,2021,gdp_percap_usd,13742.09,synthetic
+ZAF,South Africa,2021,inflation_cpi_pct,11.85,synthetic
+ZAF,South Africa,2021,exports_pct_gdp,36.4,synthetic
+ZAF,South Africa,2022,population,39293290,synthetic
+ZAF,South Africa,2022,gdp_current_usd,521270007609,synthetic
+ZAF,South Africa,2022,gdp_growth_pct,-2.74,synthetic
+ZAF,South Africa,2022,gdp_percap_usd,13266.13,synthetic
+ZAF,South Africa,2022,inflation_cpi_pct,3.44,synthetic
+ZAF,South Africa,2022,exports_pct_gdp,16.16,synthetic
+ZAF,South Africa,2023,population,39919486,synthetic
+ZAF,South Africa,2023,gdp_current_usd,528680680288,synthetic
+ZAF,South Africa,2023,gdp_growth_pct,-1.47,synthetic
+ZAF,South Africa,2023,gdp_percap_usd,13243.67,synthetic
+ZAF,South Africa,2023,inflation_cpi_pct,9.97,synthetic
+ZAF,South Africa,2023,exports_pct_gdp,21.83,synthetic
+ZAF,South Africa,2024,population,40413273,synthetic
+ZAF,South Africa,2024,gdp_current_usd,573590882643,synthetic
+ZAF,South Africa,2024,gdp_growth_pct,0.13,synthetic
+ZAF,South Africa,2024,gdp_percap_usd,14193.13,synthetic
+ZAF,South Africa,2024,inflation_cpi_pct,0.8,synthetic
+ZAF,South Africa,2024,exports_pct_gdp,55.11,synthetic
+ZAF,South Africa,2025,population,41475554,synthetic
+ZAF,South Africa,2025,gdp_current_usd,610899504953,synthetic
+ZAF,South Africa,2025,gdp_growth_pct,7.61,synthetic
+ZAF,South Africa,2025,gdp_percap_usd,14729.15,synthetic
+ZAF,South Africa,2025,inflation_cpi_pct,10.6,synthetic
+ZAF,South Africa,2025,exports_pct_gdp,50.17,synthetic
+EGY,Egypt,2016,population,44985211,synthetic
+EGY,Egypt,2016,gdp_current_usd,674355960241,synthetic
+EGY,Egypt,2016,gdp_growth_pct,-4.85,synthetic
+EGY,Egypt,2016,gdp_percap_usd,14990.61,synthetic
+EGY,Egypt,2016,inflation_cpi_pct,0.55,synthetic
+EGY,Egypt,2016,exports_pct_gdp,27.47,synthetic
+EGY,Egypt,2017,population,45407275,synthetic
+EGY,Egypt,2017,gdp_current_usd,650881996747,synthetic
+EGY,Egypt,2017,gdp_growth_pct,-0.25,synthetic
+EGY,Egypt,2017,gdp_percap_usd,14334.31,synthetic
+EGY,Egypt,2017,inflation_cpi_pct,4.73,synthetic
+EGY,Egypt,2017,exports_pct_gdp,32.0,synthetic
+EGY,Egypt,2018,population,45657669,synthetic
+EGY,Egypt,2018,gdp_current_usd,694587102210,synthetic
+EGY,Egypt,2018,gdp_growth_pct,3.42,synthetic
+EGY,Egypt,2018,gdp_percap_usd,15212.93,synthetic
+EGY,Egypt,2018,inflation_cpi_pct,1.68,synthetic
+EGY,Egypt,2018,exports_pct_gdp,47.45,synthetic
+EGY,Egypt,2019,population,46467362,synthetic
+EGY,Egypt,2019,gdp_current_usd,677090814879,synthetic
+EGY,Egypt,2019,gdp_growth_pct,5.91,synthetic
+EGY,Egypt,2019,gdp_percap_usd,14571.32,synthetic
+EGY,Egypt,2019,inflation_cpi_pct,6.72,synthetic
+EGY,Egypt,2019,exports_pct_gdp,39.74,synthetic
+EGY,Egypt,2020,population,47440120,synthetic
+EGY,Egypt,2020,gdp_current_usd,694891840149,synthetic
+EGY,Egypt,2020,gdp_growth_pct,4.73,synthetic
+EGY,Egypt,2020,gdp_percap_usd,14647.77,synthetic
+EGY,Egypt,2020,inflation_cpi_pct,11.84,synthetic
+EGY,Egypt,2020,exports_pct_gdp,17.58,synthetic
+EGY,Egypt,2021,population,47907661,synthetic
+EGY,Egypt,2021,gdp_current_usd,747050534447,synthetic
+EGY,Egypt,2021,gdp_growth_pct,-0.66,synthetic
+EGY,Egypt,2021,gdp_percap_usd,15593.55,synthetic
+EGY,Egypt,2021,inflation_cpi_pct,13.24,synthetic
+EGY,Egypt,2021,exports_pct_gdp,19.39,synthetic
+EGY,Egypt,2022,population,48714393,synthetic
+EGY,Egypt,2022,gdp_current_usd,736772449013,synthetic
+EGY,Egypt,2022,gdp_growth_pct,-4.39,synthetic
+EGY,Egypt,2022,gdp_percap_usd,15124.33,synthetic
+EGY,Egypt,2022,inflation_cpi_pct,-0.21,synthetic
+EGY,Egypt,2022,exports_pct_gdp,33.98,synthetic
+EGY,Egypt,2023,population,49740114,synthetic
+EGY,Egypt,2023,gdp_current_usd,714935501730,synthetic
+EGY,Egypt,2023,gdp_growth_pct,-4.33,synthetic
+EGY,Egypt,2023,gdp_percap_usd,14373.42,synthetic
+EGY,Egypt,2023,inflation_cpi_pct,11.91,synthetic
+EGY,Egypt,2023,exports_pct_gdp,14.6,synthetic
+EGY,Egypt,2024,population,50696566,synthetic
+EGY,Egypt,2024,gdp_current_usd,749769441594,synthetic
+EGY,Egypt,2024,gdp_growth_pct,1.87,synthetic
+EGY,Egypt,2024,gdp_percap_usd,14789.35,synthetic
+EGY,Egypt,2024,inflation_cpi_pct,13.01,synthetic
+EGY,Egypt,2024,exports_pct_gdp,40.79,synthetic
+EGY,Egypt,2025,population,52089127,synthetic
+EGY,Egypt,2025,gdp_current_usd,788495932700,synthetic
+EGY,Egypt,2025,gdp_growth_pct,-3.68,synthetic
+EGY,Egypt,2025,gdp_percap_usd,15137.44,synthetic
+EGY,Egypt,2025,inflation_cpi_pct,1.94,synthetic
+EGY,Egypt,2025,exports_pct_gdp,17.35,synthetic
+ETH,Ethiopia,2016,population,27941089,synthetic
+ETH,Ethiopia,2016,gdp_current_usd,564256269453,synthetic
+ETH,Ethiopia,2016,gdp_growth_pct,-1.88,synthetic
+ETH,Ethiopia,2016,gdp_percap_usd,20194.5,synthetic
+ETH,Ethiopia,2016,inflation_cpi_pct,5.9,synthetic
+ETH,Ethiopia,2016,exports_pct_gdp,59.06,synthetic
+ETH,Ethiopia,2017,population,28096091,synthetic
+ETH,Ethiopia,2017,gdp_current_usd,598913239066,synthetic
+ETH,Ethiopia,2017,gdp_growth_pct,-3.48,synthetic
+ETH,Ethiopia,2017,gdp_percap_usd,21316.6,synthetic
+ETH,Ethiopia,2017,inflation_cpi_pct,14.66,synthetic
+ETH,Ethiopia,2017,exports_pct_gdp,38.54,synthetic
+ETH,Ethiopia,2018,population,28283701,synthetic
+ETH,Ethiopia,2018,gdp_current_usd,598964975138,synthetic
+ETH,Ethiopia,2018,gdp_growth_pct,2.69,synthetic
+ETH,Ethiopia,2018,gdp_percap_usd,21177.04,synthetic
+ETH,Ethiopia,2018,inflation_cpi_pct,12.17,synthetic
+ETH,Ethiopia,2018,exports_pct_gdp,55.67,synthetic
+ETH,Ethiopia,2019,population,28563405,synthetic
+ETH,Ethiopia,2019,gdp_current_usd,587795124871,synthetic
+ETH,Ethiopia,2019,gdp_growth_pct,0.36,synthetic
+ETH,Ethiopia,2019,gdp_percap_usd,20578.61,synthetic
+ETH,Ethiopia,2019,inflation_cpi_pct,13.13,synthetic
+ETH,Ethiopia,2019,exports_pct_gdp,49.52,synthetic
+ETH,Ethiopia,2020,population,29323902,synthetic
+ETH,Ethiopia,2020,gdp_current_usd,582405752088,synthetic
+ETH,Ethiopia,2020,gdp_growth_pct,0.85,synthetic
+ETH,Ethiopia,2020,gdp_percap_usd,19861.13,synthetic
+ETH,Ethiopia,2020,inflation_cpi_pct,2.23,synthetic
+ETH,Ethiopia,2020,exports_pct_gdp,11.16,synthetic
+ETH,Ethiopia,2021,population,29558682,synthetic
+ETH,Ethiopia,2021,gdp_current_usd,580789312892,synthetic
+ETH,Ethiopia,2021,gdp_growth_pct,-3.42,synthetic
+ETH,Ethiopia,2021,gdp_percap_usd,19648.69,synthetic
+ETH,Ethiopia,2021,inflation_cpi_pct,14.6,synthetic
+ETH,Ethiopia,2021,exports_pct_gdp,19.25,synthetic
+ETH,Ethiopia,2022,population,30008943,synthetic
+ETH,Ethiopia,2022,gdp_current_usd,628960098148,synthetic
+ETH,Ethiopia,2022,gdp_growth_pct,2.61,synthetic
+ETH,Ethiopia,2022,gdp_percap_usd,20959.09,synthetic
+ETH,Ethiopia,2022,inflation_cpi_pct,7.29,synthetic
+ETH,Ethiopia,2022,exports_pct_gdp,39.59,synthetic
+ETH,Ethiopia,2023,population,30558339,synthetic
+ETH,Ethiopia,2023,gdp_current_usd,603024685884,synthetic
+ETH,Ethiopia,2023,gdp_growth_pct,-4.71,synthetic
+ETH,Ethiopia,2023,gdp_percap_usd,19733.56,synthetic
+ETH,Ethiopia,2023,inflation_cpi_pct,8.78,synthetic
+ETH,Ethiopia,2023,exports_pct_gdp,40.17,synthetic
+ETH,Ethiopia,2024,population,31087883,synthetic
+ETH,Ethiopia,2024,gdp_current_usd,627603944741,synthetic
+ETH,Ethiopia,2024,gdp_growth_pct,1.49,synthetic
+ETH,Ethiopia,2024,gdp_percap_usd,20188.06,synthetic
+ETH,Ethiopia,2024,inflation_cpi_pct,0.88,synthetic
+ETH,Ethiopia,2024,exports_pct_gdp,39.24,synthetic
+ETH,Ethiopia,2025,population,31660126,synthetic
+ETH,Ethiopia,2025,gdp_current_usd,603899255168,synthetic
+ETH,Ethiopia,2025,gdp_growth_pct,6.4,synthetic
+ETH,Ethiopia,2025,gdp_percap_usd,19074.44,synthetic
+ETH,Ethiopia,2025,inflation_cpi_pct,5.97,synthetic
+ETH,Ethiopia,2025,exports_pct_gdp,29.41,synthetic
+JOR,Jordan,2016,population,22186531,synthetic
+JOR,Jordan,2016,gdp_current_usd,306326391393,synthetic
+JOR,Jordan,2016,gdp_growth_pct,-4.02,synthetic
+JOR,Jordan,2016,gdp_percap_usd,13806.86,synthetic
+JOR,Jordan,2016,inflation_cpi_pct,5.06,synthetic
+JOR,Jordan,2016,exports_pct_gdp,23.02,synthetic
+JOR,Jordan,2017,population,22591895,synthetic
+JOR,Jordan,2017,gdp_current_usd,298547814208,synthetic
+JOR,Jordan,2017,gdp_growth_pct,3.37,synthetic
+JOR,Jordan,2017,gdp_percap_usd,13214.82,synthetic
+JOR,Jordan,2017,inflation_cpi_pct,8.77,synthetic
+JOR,Jordan,2017,exports_pct_gdp,48.05,synthetic
+JOR,Jordan,2018,population,22765409,synthetic
+JOR,Jordan,2018,gdp_current_usd,314552520498,synthetic
+JOR,Jordan,2018,gdp_growth_pct,-3.45,synthetic
+JOR,Jordan,2018,gdp_percap_usd,13817.13,synthetic
+JOR,Jordan,2018,inflation_cpi_pct,6.65,synthetic
+JOR,Jordan,2018,exports_pct_gdp,11.2,synthetic
+JOR,Jordan,2019,population,23165839,synthetic
+JOR,Jordan,2019,gdp_current_usd,326390781951,synthetic
+JOR,Jordan,2019,gdp_growth_pct,-3.77,synthetic
+JOR,Jordan,2019,gdp_percap_usd,14089.31,synthetic
+JOR,Jordan,2019,inflation_cpi_pct,4.26,synthetic
+JOR,Jordan,2019,exports_pct_gdp,10.03,synthetic
+JOR,Jordan,2020,population,23399213,synthetic
+JOR,Jordan,2020,gdp_current_usd,332869555870,synthetic
+JOR,Jordan,2020,gdp_growth_pct,-3.9,synthetic
+JOR,Jordan,2020,gdp_percap_usd,14225.67,synthetic
+JOR,Jordan,2020,inflation_cpi_pct,6.43,synthetic
+JOR,Jordan,2020,exports_pct_gdp,52.6,synthetic
+JOR,Jordan,2021,population,24036555,synthetic
+JOR,Jordan,2021,gdp_current_usd,344298052268,synthetic
+JOR,Jordan,2021,gdp_growth_pct,0.1,synthetic
+JOR,Jordan,2021,gdp_percap_usd,14323.94,synthetic
+JOR,Jordan,2021,inflation_cpi_pct,13.11,synthetic
+JOR,Jordan,2021,exports_pct_gdp,58.98,synthetic
+JOR,Jordan,2022,population,24395886,synthetic
+JOR,Jordan,2022,gdp_current_usd,347011770100,synthetic
+JOR,Jordan,2022,gdp_growth_pct,-1.26,synthetic
+JOR,Jordan,2022,gdp_percap_usd,14224.19,synthetic
+JOR,Jordan,2022,inflation_cpi_pct,8.41,synthetic
+JOR,Jordan,2022,exports_pct_gdp,52.25,synthetic
+JOR,Jordan,2023,population,24626889,synthetic
+JOR,Jordan,2023,gdp_current_usd,366783140527,synthetic
+JOR,Jordan,2023,gdp_growth_pct,5.4,synthetic
+JOR,Jordan,2023,gdp_percap_usd,14893.6,synthetic
+JOR,Jordan,2023,inflation_cpi_pct,3.92,synthetic
+JOR,Jordan,2023,exports_pct_gdp,25.72,synthetic
+JOR,Jordan,2024,population,24884091,synthetic
+JOR,Jordan,2024,gdp_current_usd,387294871360,synthetic
+JOR,Jordan,2024,gdp_growth_pct,4.88,synthetic
+JOR,Jordan,2024,gdp_percap_usd,15563.95,synthetic
+JOR,Jordan,2024,inflation_cpi_pct,8.77,synthetic
+JOR,Jordan,2024,exports_pct_gdp,36.41,synthetic
+JOR,Jordan,2025,population,25462818,synthetic
+JOR,Jordan,2025,gdp_current_usd,399372727706,synthetic
+JOR,Jordan,2025,gdp_growth_pct,0.53,synthetic
+JOR,Jordan,2025,gdp_percap_usd,15684.55,synthetic
+JOR,Jordan,2025,inflation_cpi_pct,11.32,synthetic
+JOR,Jordan,2025,exports_pct_gdp,43.46,synthetic
+MAR,Morocco,2016,population,37055999,synthetic
+MAR,Morocco,2016,gdp_current_usd,215393597866,synthetic
+MAR,Morocco,2016,gdp_growth_pct,-1.26,synthetic
+MAR,Morocco,2016,gdp_percap_usd,5812.65,synthetic
+MAR,Morocco,2016,inflation_cpi_pct,10.38,synthetic
+MAR,Morocco,2016,exports_pct_gdp,42.06,synthetic
+MAR,Morocco,2017,population,37605915,synthetic
+MAR,Morocco,2017,gdp_current_usd,234176849388,synthetic
+MAR,Morocco,2017,gdp_growth_pct,2.82,synthetic
+MAR,Morocco,2017,gdp_percap_usd,6227.13,synthetic
+MAR,Morocco,2017,inflation_cpi_pct,4.32,synthetic
+MAR,Morocco,2017,exports_pct_gdp,50.07,synthetic
+MAR,Morocco,2018,population,37828961,synthetic
+MAR,Morocco,2018,gdp_current_usd,242922023727,synthetic
+MAR,Morocco,2018,gdp_growth_pct,-2.65,synthetic
+MAR,Morocco,2018,gdp_percap_usd,6421.59,synthetic
+MAR,Morocco,2018,inflation_cpi_pct,10.86,synthetic
+MAR,Morocco,2018,exports_pct_gdp,21.13,synthetic
+MAR,Morocco,2019,population,38090251,synthetic
+MAR,Morocco,2019,gdp_current_usd,247705049973,synthetic
+MAR,Morocco,2019,gdp_growth_pct,3.96,synthetic
+MAR,Morocco,2019,gdp_percap_usd,6503.11,synthetic
+MAR,Morocco,2019,inflation_cpi_pct,7.8,synthetic
+MAR,Morocco,2019,exports_pct_gdp,56.05,synthetic
+MAR,Morocco,2020,population,39005448,synthetic
+MAR,Morocco,2020,gdp_current_usd,266187151883,synthetic
+MAR,Morocco,2020,gdp_growth_pct,-3.11,synthetic
+MAR,Morocco,2020,gdp_percap_usd,6824.36,synthetic
+MAR,Morocco,2020,inflation_cpi_pct,-0.43,synthetic
+MAR,Morocco,2020,exports_pct_gdp,14.37,synthetic
+MAR,Morocco,2021,population,39303062,synthetic
+MAR,Morocco,2021,gdp_current_usd,263309270970,synthetic
+MAR,Morocco,2021,gdp_growth_pct,1.52,synthetic
+MAR,Morocco,2021,gdp_percap_usd,6699.46,synthetic
+MAR,Morocco,2021,inflation_cpi_pct,7.17,synthetic
+MAR,Morocco,2021,exports_pct_gdp,49.99,synthetic
+MAR,Morocco,2022,population,40473400,synthetic
+MAR,Morocco,2022,gdp_current_usd,275455949262,synthetic
+MAR,Morocco,2022,gdp_growth_pct,4.15,synthetic
+MAR,Morocco,2022,gdp_percap_usd,6805.85,synthetic
+MAR,Morocco,2022,inflation_cpi_pct,2.05,synthetic
+MAR,Morocco,2022,exports_pct_gdp,54.86,synthetic
+MAR,Morocco,2023,population,40939790,synthetic
+MAR,Morocco,2023,gdp_current_usd,298483578788,synthetic
+MAR,Morocco,2023,gdp_growth_pct,3.02,synthetic
+MAR,Morocco,2023,gdp_percap_usd,7290.79,synthetic
+MAR,Morocco,2023,inflation_cpi_pct,0.63,synthetic
+MAR,Morocco,2023,exports_pct_gdp,30.81,synthetic
+MAR,Morocco,2024,population,41273636,synthetic
+MAR,Morocco,2024,gdp_current_usd,311770693946,synthetic
+MAR,Morocco,2024,gdp_growth_pct,4.85,synthetic
+MAR,Morocco,2024,gdp_percap_usd,7553.75,synthetic
+MAR,Morocco,2024,inflation_cpi_pct,0.01,synthetic
+MAR,Morocco,2024,exports_pct_gdp,43.54,synthetic
+MAR,Morocco,2025,population,41890997,synthetic
+MAR,Morocco,2025,gdp_current_usd,331880079943,synthetic
+MAR,Morocco,2025,gdp_growth_pct,3.6,synthetic
+MAR,Morocco,2025,gdp_percap_usd,7922.47,synthetic
+MAR,Morocco,2025,inflation_cpi_pct,13.88,synthetic
+MAR,Morocco,2025,exports_pct_gdp,28.35,synthetic
+TUN,Tunisia,2016,population,50525852,synthetic
+TUN,Tunisia,2016,gdp_current_usd,765596891457,synthetic
+TUN,Tunisia,2016,gdp_growth_pct,4.41,synthetic
+TUN,Tunisia,2016,gdp_percap_usd,15152.58,synthetic
+TUN,Tunisia,2016,inflation_cpi_pct,9.17,synthetic
+TUN,Tunisia,2016,exports_pct_gdp,22.16,synthetic
+TUN,Tunisia,2017,population,51006710,synthetic
+TUN,Tunisia,2017,gdp_current_usd,739915941829,synthetic
+TUN,Tunisia,2017,gdp_growth_pct,1.31,synthetic
+TUN,Tunisia,2017,gdp_percap_usd,14506.25,synthetic
+TUN,Tunisia,2017,inflation_cpi_pct,11.18,synthetic
+TUN,Tunisia,2017,exports_pct_gdp,23.85,synthetic
+TUN,Tunisia,2018,population,52144598,synthetic
+TUN,Tunisia,2018,gdp_current_usd,751600513273,synthetic
+TUN,Tunisia,2018,gdp_growth_pct,3.83,synthetic
+TUN,Tunisia,2018,gdp_percap_usd,14413.78,synthetic
+TUN,Tunisia,2018,inflation_cpi_pct,-0.03,synthetic
+TUN,Tunisia,2018,exports_pct_gdp,32.49,synthetic
+TUN,Tunisia,2019,population,53248322,synthetic
+TUN,Tunisia,2019,gdp_current_usd,731533187666,synthetic
+TUN,Tunisia,2019,gdp_growth_pct,-1.68,synthetic
+TUN,Tunisia,2019,gdp_percap_usd,13738.15,synthetic
+TUN,Tunisia,2019,inflation_cpi_pct,12.93,synthetic
+TUN,Tunisia,2019,exports_pct_gdp,48.67,synthetic
+TUN,Tunisia,2020,population,53949628,synthetic
+TUN,Tunisia,2020,gdp_current_usd,698335980754,synthetic
+TUN,Tunisia,2020,gdp_growth_pct,1.04,synthetic
+TUN,Tunisia,2020,gdp_percap_usd,12944.22,synthetic
+TUN,Tunisia,2020,inflation_cpi_pct,4.42,synthetic
+TUN,Tunisia,2020,exports_pct_gdp,10.01,synthetic
+TUN,Tunisia,2021,population,54686789,synthetic
+TUN,Tunisia,2021,gdp_current_usd,665710573607,synthetic
+TUN,Tunisia,2021,gdp_growth_pct,-0.32,synthetic
+TUN,Tunisia,2021,gdp_percap_usd,12173.15,synthetic
+TUN,Tunisia,2021,inflation_cpi_pct,1.27,synthetic
+TUN,Tunisia,2021,exports_pct_gdp,45.1,synthetic
+TUN,Tunisia,2022,population,56038705,synthetic
+TUN,Tunisia,2022,gdp_current_usd,702537430498,synthetic
+TUN,Tunisia,2022,gdp_growth_pct,-3.78,synthetic
+TUN,Tunisia,2022,gdp_percap_usd,12536.65,synthetic
+TUN,Tunisia,2022,inflation_cpi_pct,6.94,synthetic
+TUN,Tunisia,2022,exports_pct_gdp,43.68,synthetic
+TUN,Tunisia,2023,population,57595306,synthetic
+TUN,Tunisia,2023,gdp_current_usd,683476813247,synthetic
+TUN,Tunisia,2023,gdp_growth_pct,5.42,synthetic
+TUN,Tunisia,2023,gdp_percap_usd,11866.88,synthetic
+TUN,Tunisia,2023,inflation_cpi_pct,7.75,synthetic
+TUN,Tunisia,2023,exports_pct_gdp,30.79,synthetic
+TUN,Tunisia,2024,population,58006674,synthetic
+TUN,Tunisia,2024,gdp_current_usd,722653574469,synthetic
+TUN,Tunisia,2024,gdp_growth_pct,2.86,synthetic
+TUN,Tunisia,2024,gdp_percap_usd,12458.11,synthetic
+TUN,Tunisia,2024,inflation_cpi_pct,14.19,synthetic
+TUN,Tunisia,2024,exports_pct_gdp,55.05,synthetic
+TUN,Tunisia,2025,population,58673987,synthetic
+TUN,Tunisia,2025,gdp_current_usd,731673791469,synthetic
+TUN,Tunisia,2025,gdp_growth_pct,-4.63,synthetic
+TUN,Tunisia,2025,gdp_percap_usd,12470.16,synthetic
+TUN,Tunisia,2025,inflation_cpi_pct,12.88,synthetic
+TUN,Tunisia,2025,exports_pct_gdp,23.17,synthetic

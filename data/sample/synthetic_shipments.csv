@@ -1,0 +1,301 @@
+country_iso3,country_name,year,model,units,data_status
+SAU,Saudi Arabia,2016,Demo A,672,synthetic
+SAU,Saudi Arabia,2016,Demo B,1112,synthetic
+SAU,Saudi Arabia,2016,Demo C,1289,synthetic
+SAU,Saudi Arabia,2017,Demo A,551,synthetic
+SAU,Saudi Arabia,2017,Demo B,1283,synthetic
+SAU,Saudi Arabia,2017,Demo C,598,synthetic
+SAU,Saudi Arabia,2018,Demo A,262,synthetic
+SAU,Saudi Arabia,2018,Demo B,502,synthetic
+SAU,Saudi Arabia,2018,Demo C,1094,synthetic
+SAU,Saudi Arabia,2019,Demo A,486,synthetic
+SAU,Saudi Arabia,2019,Demo B,575,synthetic
+SAU,Saudi Arabia,2019,Demo C,1093,synthetic
+SAU,Saudi Arabia,2020,Demo A,434,synthetic
+SAU,Saudi Arabia,2020,Demo B,888,synthetic
+SAU,Saudi Arabia,2020,Demo C,1200,synthetic
+SAU,Saudi Arabia,2021,Demo A,685,synthetic
+SAU,Saudi Arabia,2021,Demo B,553,synthetic
+SAU,Saudi Arabia,2021,Demo C,478,synthetic
+SAU,Saudi Arabia,2022,Demo A,1092,synthetic
+SAU,Saudi Arabia,2022,Demo B,1152,synthetic
+SAU,Saudi Arabia,2022,Demo C,897,synthetic
+SAU,Saudi Arabia,2023,Demo A,265,synthetic
+SAU,Saudi Arabia,2023,Demo B,322,synthetic
+SAU,Saudi Arabia,2023,Demo C,1270,synthetic
+SAU,Saudi Arabia,2024,Demo A,977,synthetic
+SAU,Saudi Arabia,2024,Demo B,1214,synthetic
+SAU,Saudi Arabia,2024,Demo C,1283,synthetic
+SAU,Saudi Arabia,2025,Demo A,723,synthetic
+SAU,Saudi Arabia,2025,Demo B,157,synthetic
+SAU,Saudi Arabia,2025,Demo C,892,synthetic
+ARE,United Arab Emirates,2016,Demo A,122,synthetic
+ARE,United Arab Emirates,2016,Demo B,383,synthetic
+ARE,United Arab Emirates,2016,Demo C,134,synthetic
+ARE,United Arab Emirates,2017,Demo A,239,synthetic
+ARE,United Arab Emirates,2017,Demo B,1054,synthetic
+ARE,United Arab Emirates,2017,Demo C,104,synthetic
+ARE,United Arab Emirates,2018,Demo A,679,synthetic
+ARE,United Arab Emirates,2018,Demo B,1045,synthetic
+ARE,United Arab Emirates,2018,Demo C,654,synthetic
+ARE,United Arab Emirates,2019,Demo A,475,synthetic
+ARE,United Arab Emirates,2019,Demo B,944,synthetic
+ARE,United Arab Emirates,2019,Demo C,65,synthetic
+ARE,United Arab Emirates,2020,Demo A,787,synthetic
+ARE,United Arab Emirates,2020,Demo B,771,synthetic
+ARE,United Arab Emirates,2020,Demo C,673,synthetic
+ARE,United Arab Emirates,2021,Demo A,696,synthetic
+ARE,United Arab Emirates,2021,Demo B,1241,synthetic
+ARE,United Arab Emirates,2021,Demo C,284,synthetic
+ARE,United Arab Emirates,2022,Demo A,798,synthetic
+ARE,United Arab Emirates,2022,Demo B,745,synthetic
+ARE,United Arab Emirates,2022,Demo C,355,synthetic
+ARE,United Arab Emirates,2023,Demo A,153,synthetic
+ARE,United Arab Emirates,2023,Demo B,640,synthetic
+ARE,United Arab Emirates,2023,Demo C,97,synthetic
+ARE,United Arab Emirates,2024,Demo A,1279,synthetic
+ARE,United Arab Emirates,2024,Demo B,762,synthetic
+ARE,United Arab Emirates,2024,Demo C,643,synthetic
+ARE,United Arab Emirates,2025,Demo A,723,synthetic
+ARE,United Arab Emirates,2025,Demo B,38,synthetic
+ARE,United Arab Emirates,2025,Demo C,848,synthetic
+OMN,Oman,2016,Demo A,348,synthetic
+OMN,Oman,2016,Demo B,463,synthetic
+OMN,Oman,2016,Demo C,1105,synthetic
+OMN,Oman,2017,Demo A,543,synthetic
+OMN,Oman,2017,Demo B,261,synthetic
+OMN,Oman,2017,Demo C,552,synthetic
+OMN,Oman,2018,Demo A,614,synthetic
+OMN,Oman,2018,Demo B,84,synthetic
+OMN,Oman,2018,Demo C,693,synthetic
+OMN,Oman,2019,Demo A,715,synthetic
+OMN,Oman,2019,Demo B,833,synthetic
+OMN,Oman,2019,Demo C,681,synthetic
+OMN,Oman,2020,Demo A,403,synthetic
+OMN,Oman,2020,Demo B,22,synthetic
+OMN,Oman,2020,Demo C,255,synthetic
+OMN,Oman,2021,Demo A,873,synthetic
+OMN,Oman,2021,Demo B,1288,synthetic
+OMN,Oman,2021,Demo C,1080,synthetic
+OMN,Oman,2022,Demo A,3,synthetic
+OMN,Oman,2022,Demo B,982,synthetic
+OMN,Oman,2022,Demo C,1068,synthetic
+OMN,Oman,2023,Demo A,973,synthetic
+OMN,Oman,2023,Demo B,567,synthetic
+OMN,Oman,2023,Demo C,869,synthetic
+OMN,Oman,2024,Demo A,318,synthetic
+OMN,Oman,2024,Demo B,17,synthetic
+OMN,Oman,2024,Demo C,342,synthetic
+OMN,Oman,2025,Demo A,1097,synthetic
+OMN,Oman,2025,Demo B,687,synthetic
+OMN,Oman,2025,Demo C,618,synthetic
+KEN,Kenya,2016,Demo A,18,synthetic
+KEN,Kenya,2016,Demo B,484,synthetic
+KEN,Kenya,2016,Demo C,515,synthetic
+KEN,Kenya,2017,Demo A,420,synthetic
+KEN,Kenya,2017,Demo B,506,synthetic
+KEN,Kenya,2017,Demo C,875,synthetic
+KEN,Kenya,2018,Demo A,525,synthetic
+KEN,Kenya,2018,Demo B,590,synthetic
+KEN,Kenya,2018,Demo C,1097,synthetic
+KEN,Kenya,2019,Demo A,1139,synthetic
+KEN,Kenya,2019,Demo B,970,synthetic
+KEN,Kenya,2019,Demo C,163,synthetic
+KEN,Kenya,2020,Demo A,157,synthetic
+KEN,Kenya,2020,Demo B,437,synthetic
+KEN,Kenya,2020,Demo C,616,synthetic
+KEN,Kenya,2021,Demo A,1141,synthetic
+KEN,Kenya,2021,Demo B,522,synthetic
+KEN,Kenya,2021,Demo C,721,synthetic
+KEN,Kenya,2022,Demo A,152,synthetic
+KEN,Kenya,2022,Demo B,294,synthetic
+KEN,Kenya,2022,Demo C,1147,synthetic
+KEN,Kenya,2023,Demo A,96,synthetic
+KEN,Kenya,2023,Demo B,471,synthetic
+KEN,Kenya,2023,Demo C,896,synthetic
+KEN,Kenya,2024,Demo A,66,synthetic
+KEN,Kenya,2024,Demo B,976,synthetic
+KEN,Kenya,2024,Demo C,210,synthetic
+KEN,Kenya,2025,Demo A,156,synthetic
+KEN,Kenya,2025,Demo B,876,synthetic
+KEN,Kenya,2025,Demo C,93,synthetic
+ZAF,South Africa,2016,Demo A,789,synthetic
+ZAF,South Africa,2016,Demo B,412,synthetic
+ZAF,South Africa,2016,Demo C,389,synthetic
+ZAF,South Africa,2017,Demo A,703,synthetic
+ZAF,South Africa,2017,Demo B,725,synthetic
+ZAF,South Africa,2017,Demo C,186,synthetic
+ZAF,South Africa,2018,Demo A,889,synthetic
+ZAF,South Africa,2018,Demo B,171,synthetic
+ZAF,South Africa,2018,Demo C,654,synthetic
+ZAF,South Africa,2019,Demo A,673,synthetic
+ZAF,South Africa,2019,Demo B,1064,synthetic
+ZAF,South Africa,2019,Demo C,758,synthetic
+ZAF,South Africa,2020,Demo A,1178,synthetic
+ZAF,South Africa,2020,Demo B,1118,synthetic
+ZAF,South Africa,2020,Demo C,194,synthetic
+ZAF,South Africa,2021,Demo A,1300,synthetic
+ZAF,South Africa,2021,Demo B,1232,synthetic
+ZAF,South Africa,2021,Demo C,24,synthetic
+ZAF,South Africa,2022,Demo A,1033,synthetic
+ZAF,South Africa,2022,Demo B,357,synthetic
+ZAF,South Africa,2022,Demo C,845,synthetic
+ZAF,South Africa,2023,Demo A,377,synthetic
+ZAF,South Africa,2023,Demo B,994,synthetic
+ZAF,South Africa,2023,Demo C,765,synthetic
+ZAF,South Africa,2024,Demo A,695,synthetic
+ZAF,South Africa,2024,Demo B,506,synthetic
+ZAF,South Africa,2024,Demo C,764,synthetic
+ZAF,South Africa,2025,Demo A,418,synthetic
+ZAF,South Africa,2025,Demo B,396,synthetic
+ZAF,South Africa,2025,Demo C,847,synthetic
+EGY,Egypt,2016,Demo A,105,synthetic
+EGY,Egypt,2016,Demo B,2,synthetic
+EGY,Egypt,2016,Demo C,1188,synthetic
+EGY,Egypt,2017,Demo A,991,synthetic
+EGY,Egypt,2017,Demo B,70,synthetic
+EGY,Egypt,2017,Demo C,280,synthetic
+EGY,Egypt,2018,Demo A,555,synthetic
+EGY,Egypt,2018,Demo B,540,synthetic
+EGY,Egypt,2018,Demo C,974,synthetic
+EGY,Egypt,2019,Demo A,1236,synthetic
+EGY,Egypt,2019,Demo B,507,synthetic
+EGY,Egypt,2019,Demo C,461,synthetic
+EGY,Egypt,2020,Demo A,979,synthetic
+EGY,Egypt,2020,Demo B,1136,synthetic
+EGY,Egypt,2020,Demo C,585,synthetic
+EGY,Egypt,2021,Demo A,90,synthetic
+EGY,Egypt,2021,Demo B,358,synthetic
+EGY,Egypt,2021,Demo C,15,synthetic
+EGY,Egypt,2022,Demo A,868,synthetic
+EGY,Egypt,2022,Demo B,556,synthetic
+EGY,Egypt,2022,Demo C,1047,synthetic
+EGY,Egypt,2023,Demo A,552,synthetic
+EGY,Egypt,2023,Demo B,309,synthetic
+EGY,Egypt,2023,Demo C,1262,synthetic
+EGY,Egypt,2024,Demo A,574,synthetic
+EGY,Egypt,2024,Demo B,1059,synthetic
+EGY,Egypt,2024,Demo C,302,synthetic
+EGY,Egypt,2025,Demo A,1171,synthetic
+EGY,Egypt,2025,Demo B,377,synthetic
+EGY,Egypt,2025,Demo C,1091,synthetic
+ETH,Ethiopia,2016,Demo A,385,synthetic
+ETH,Ethiopia,2016,Demo B,711,synthetic
+ETH,Ethiopia,2016,Demo C,577,synthetic
+ETH,Ethiopia,2017,Demo A,1121,synthetic
+ETH,Ethiopia,2017,Demo B,628,synthetic
+ETH,Ethiopia,2017,Demo C,1029,synthetic
+ETH,Ethiopia,2018,Demo A,949,synthetic
+ETH,Ethiopia,2018,Demo B,201,synthetic
+ETH,Ethiopia,2018,Demo C,760,synthetic
+ETH,Ethiopia,2019,Demo A,946,synthetic
+ETH,Ethiopia,2019,Demo B,610,synthetic
+ETH,Ethiopia,2019,Demo C,29,synthetic
+ETH,Ethiopia,2020,Demo A,515,synthetic
+ETH,Ethiopia,2020,Demo B,865,synthetic
+ETH,Ethiopia,2020,Demo C,908,synthetic
+ETH,Ethiopia,2021,Demo A,233,synthetic
+ETH,Ethiopia,2021,Demo B,412,synthetic
+ETH,Ethiopia,2021,Demo C,785,synthetic
+ETH,Ethiopia,2022,Demo A,695,synthetic
+ETH,Ethiopia,2022,Demo B,1002,synthetic
+ETH,Ethiopia,2022,Demo C,935,synthetic
+ETH,Ethiopia,2023,Demo A,1153,synthetic
+ETH,Ethiopia,2023,Demo B,23,synthetic
+ETH,Ethiopia,2023,Demo C,172,synthetic
+ETH,Ethiopia,2024,Demo A,144,synthetic
+ETH,Ethiopia,2024,Demo B,1227,synthetic
+ETH,Ethiopia,2024,Demo C,1119,synthetic
+ETH,Ethiopia,2025,Demo A,1205,synthetic
+ETH,Ethiopia,2025,Demo B,1190,synthetic
+ETH,Ethiopia,2025,Demo C,236,synthetic
+JOR,Jordan,2016,Demo A,48,synthetic
+JOR,Jordan,2016,Demo B,262,synthetic
+JOR,Jordan,2016,Demo C,675,synthetic
+JOR,Jordan,2017,Demo A,176,synthetic
+JOR,Jordan,2017,Demo B,977,synthetic
+JOR,Jordan,2017,Demo C,1099,synthetic
+JOR,Jordan,2018,Demo A,70,synthetic
+JOR,Jordan,2018,Demo B,351,synthetic
+JOR,Jordan,2018,Demo C,55,synthetic
+JOR,Jordan,2019,Demo A,1249,synthetic
+JOR,Jordan,2019,Demo B,502,synthetic
+JOR,Jordan,2019,Demo C,1242,synthetic
+JOR,Jordan,2020,Demo A,233,synthetic
+JOR,Jordan,2020,Demo B,489,synthetic
+JOR,Jordan,2020,Demo C,256,synthetic
+JOR,Jordan,2021,Demo A,793,synthetic
+JOR,Jordan,2021,Demo B,1085,synthetic
+JOR,Jordan,2021,Demo C,736,synthetic
+JOR,Jordan,2022,Demo A,1058,synthetic
+JOR,Jordan,2022,Demo B,1207,synthetic
+JOR,Jordan,2022,Demo C,196,synthetic
+JOR,Jordan,2023,Demo A,565,synthetic
+JOR,Jordan,2023,Demo B,1081,synthetic
+JOR,Jordan,2023,Demo C,462,synthetic
+JOR,Jordan,2024,Demo A,600,synthetic
+JOR,Jordan,2024,Demo B,668,synthetic
+JOR,Jordan,2024,Demo C,672,synthetic
+JOR,Jordan,2025,Demo A,626,synthetic
+JOR,Jordan,2025,Demo B,905,synthetic
+JOR,Jordan,2025,Demo C,789,synthetic
+MAR,Morocco,2016,Demo A,615,synthetic
+MAR,Morocco,2016,Demo B,308,synthetic
+MAR,Morocco,2016,Demo C,1144,synthetic
+MAR,Morocco,2017,Demo A,346,synthetic
+MAR,Morocco,2017,Demo B,1176,synthetic
+MAR,Morocco,2017,Demo C,283,synthetic
+MAR,Morocco,2018,Demo A,1241,synthetic
+MAR,Morocco,2018,Demo B,359,synthetic
+MAR,Morocco,2018,Demo C,25,synthetic
+MAR,Morocco,2019,Demo A,858,synthetic
+MAR,Morocco,2019,Demo B,720,synthetic
+MAR,Morocco,2019,Demo C,1126,synthetic
+MAR,Morocco,2020,Demo A,442,synthetic
+MAR,Morocco,2020,Demo B,87,synthetic
+MAR,Morocco,2020,Demo C,682,synthetic
+MAR,Morocco,2021,Demo A,1190,synthetic
+MAR,Morocco,2021,Demo B,889,synthetic
+MAR,Morocco,2021,Demo C,971,synthetic
+MAR,Morocco,2022,Demo A,322,synthetic
+MAR,Morocco,2022,Demo B,1256,synthetic
+MAR,Morocco,2022,Demo C,1048,synthetic
+MAR,Morocco,2023,Demo A,163,synthetic
+MAR,Morocco,2023,Demo B,1198,synthetic
+MAR,Morocco,2023,Demo C,902,synthetic
+MAR,Morocco,2024,Demo A,1268,synthetic
+MAR,Morocco,2024,Demo B,803,synthetic
+MAR,Morocco,2024,Demo C,777,synthetic
+MAR,Morocco,2025,Demo A,1280,synthetic
+MAR,Morocco,2025,Demo B,719,synthetic
+MAR,Morocco,2025,Demo C,1077,synthetic
+TUN,Tunisia,2016,Demo A,430,synthetic
+TUN,Tunisia,2016,Demo B,613,synthetic
+TUN,Tunisia,2016,Demo C,720,synthetic
+TUN,Tunisia,2017,Demo A,770,synthetic
+TUN,Tunisia,2017,Demo B,587,synthetic
+TUN,Tunisia,2017,Demo C,203,synthetic
+TUN,Tunisia,2018,Demo A,926,synthetic
+TUN,Tunisia,2018,Demo B,288,synthetic
+TUN,Tunisia,2018,Demo C,755,synthetic
+TUN,Tunisia,2019,Demo A,344,synthetic
+TUN,Tunisia,2019,Demo B,637,synthetic
+TUN,Tunisia,2019,Demo C,160,synthetic
+TUN,Tunisia,2020,Demo A,794,synthetic
+TUN,Tunisia,2020,Demo B,1067,synthetic
+TUN,Tunisia,2020,Demo C,256,synthetic
+TUN,Tunisia,2021,Demo A,1119,synthetic
+TUN,Tunisia,2021,Demo B,795,synthetic
+TUN,Tunisia,2021,Demo C,983,synthetic
+TUN,Tunisia,2022,Demo A,1121,synthetic
+TUN,Tunisia,2022,Demo B,343,synthetic
+TUN,Tunisia,2022,Demo C,105,synthetic
+TUN,Tunisia,2023,Demo A,828,synthetic
+TUN,Tunisia,2023,Demo B,264,synthetic
+TUN,Tunisia,2023,Demo C,843,synthetic
+TUN,Tunisia,2024,Demo A,1173,synthetic
+TUN,Tunisia,2024,Demo B,821,synthetic
+TUN,Tunisia,2024,Demo C,807,synthetic
+TUN,Tunisia,2025,Demo A,841,synthetic
+TUN,Tunisia,2025,Demo B,532,synthetic
+TUN,Tunisia,2025,Demo C,273,synthetic

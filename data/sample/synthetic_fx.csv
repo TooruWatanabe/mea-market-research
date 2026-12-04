@@ -1,0 +1,1201 @@
+month,iso3,country,currency,pair,usd_to_local,data_status
+2016-01-01,SAU,Saudi Arabia,SAR,USD/SAR,25.1469,synthetic
+2016-02-01,SAU,Saudi Arabia,SAR,USD/SAR,25.7386,synthetic
+2016-03-01,SAU,Saudi Arabia,SAR,USD/SAR,27.2649,synthetic
+2016-04-01,SAU,Saudi Arabia,SAR,USD/SAR,26.906,synthetic
+2016-05-01,SAU,Saudi Arabia,SAR,USD/SAR,28.0528,synthetic
+2016-06-01,SAU,Saudi Arabia,SAR,USD/SAR,29.4519,synthetic
+2016-07-01,SAU,Saudi Arabia,SAR,USD/SAR,28.3334,synthetic
+2016-08-01,SAU,Saudi Arabia,SAR,USD/SAR,28.2011,synthetic
+2016-09-01,SAU,Saudi Arabia,SAR,USD/SAR,27.6727,synthetic
+2016-10-01,SAU,Saudi Arabia,SAR,USD/SAR,27.0807,synthetic
+2016-11-01,SAU,Saudi Arabia,SAR,USD/SAR,27.9173,synthetic
+2016-12-01,SAU,Saudi Arabia,SAR,USD/SAR,28.7449,synthetic
+2017-01-01,SAU,Saudi Arabia,SAR,USD/SAR,30.3111,synthetic
+2017-02-01,SAU,Saudi Arabia,SAR,USD/SAR,31.8508,synthetic
+2017-03-01,SAU,Saudi Arabia,SAR,USD/SAR,33.5431,synthetic
+2017-04-01,SAU,Saudi Arabia,SAR,USD/SAR,34.1654,synthetic
+2017-05-01,SAU,Saudi Arabia,SAR,USD/SAR,33.1886,synthetic
+2017-06-01,SAU,Saudi Arabia,SAR,USD/SAR,32.4743,synthetic
+2017-07-01,SAU,Saudi Arabia,SAR,USD/SAR,31.735,synthetic
+2017-08-01,SAU,Saudi Arabia,SAR,USD/SAR,31.9702,synthetic
+2017-09-01,SAU,Saudi Arabia,SAR,USD/SAR,31.2308,synthetic
+2017-10-01,SAU,Saudi Arabia,SAR,USD/SAR,32.7431,synthetic
+2017-11-01,SAU,Saudi Arabia,SAR,USD/SAR,34.4328,synthetic
+2017-12-01,SAU,Saudi Arabia,SAR,USD/SAR,34.3521,synthetic
+2018-01-01,SAU,Saudi Arabia,SAR,USD/SAR,34.9343,synthetic
+2018-02-01,SAU,Saudi Arabia,SAR,USD/SAR,34.9981,synthetic
+2018-03-01,SAU,Saudi Arabia,SAR,USD/SAR,36.5576,synthetic
+2018-04-01,SAU,Saudi Arabia,SAR,USD/SAR,38.2541,synthetic
+2018-05-01,SAU,Saudi Arabia,SAR,USD/SAR,39.6469,synthetic
+2018-06-01,SAU,Saudi Arabia,SAR,USD/SAR,38.53,synthetic
+2018-07-01,SAU,Saudi Arabia,SAR,USD/SAR,39.2558,synthetic
+2018-08-01,SAU,Saudi Arabia,SAR,USD/SAR,39.6385,synthetic
+2018-09-01,SAU,Saudi Arabia,SAR,USD/SAR,38.1046,synthetic
+2018-10-01,SAU,Saudi Arabia,SAR,USD/SAR,37.5542,synthetic
+2018-11-01,SAU,Saudi Arabia,SAR,USD/SAR,37.3203,synthetic
+2018-12-01,SAU,Saudi Arabia,SAR,USD/SAR,38.1189,synthetic
+2019-01-01,SAU,Saudi Arabia,SAR,USD/SAR,39.9292,synthetic
+2019-02-01,SAU,Saudi Arabia,SAR,USD/SAR,39.9024,synthetic
+2019-03-01,SAU,Saudi Arabia,SAR,USD/SAR,38.7456,synthetic
+2019-04-01,SAU,Saudi Arabia,SAR,USD/SAR,38.1407,synthetic
+2019-05-01,SAU,Saudi Arabia,SAR,USD/SAR,36.8388,synthetic
+2019-06-01,SAU,Saudi Arabia,SAR,USD/SAR,37.367,synthetic
+2019-07-01,SAU,Saudi Arabia,SAR,USD/SAR,36.61,synthetic
+2019-08-01,SAU,Saudi Arabia,SAR,USD/SAR,38.6782,synthetic
+2019-09-01,SAU,Saudi Arabia,SAR,USD/SAR,37.8522,synthetic
+2019-10-01,SAU,Saudi Arabia,SAR,USD/SAR,38.7373,synthetic
+2019-11-01,SAU,Saudi Arabia,SAR,USD/SAR,40.6285,synthetic
+2019-12-01,SAU,Saudi Arabia,SAR,USD/SAR,40.3538,synthetic
+2020-01-01,SAU,Saudi Arabia,SAR,USD/SAR,40.2597,synthetic
+2020-02-01,SAU,Saudi Arabia,SAR,USD/SAR,40.6752,synthetic
+2020-03-01,SAU,Saudi Arabia,SAR,USD/SAR,40.7166,synthetic
+2020-04-01,SAU,Saudi Arabia,SAR,USD/SAR,42.5785,synthetic
+2020-05-01,SAU,Saudi Arabia,SAR,USD/SAR,41.0863,synthetic
+2020-06-01,SAU,Saudi Arabia,SAR,USD/SAR,40.0131,synthetic
+2020-07-01,SAU,Saudi Arabia,SAR,USD/SAR,39.0889,synthetic
+2020-08-01,SAU,Saudi Arabia,SAR,USD/SAR,37.8674,synthetic
+2020-09-01,SAU,Saudi Arabia,SAR,USD/SAR,36.809,synthetic
+2020-10-01,SAU,Saudi Arabia,SAR,USD/SAR,37.4084,synthetic
+2020-11-01,SAU,Saudi Arabia,SAR,USD/SAR,36.1582,synthetic
+2020-12-01,SAU,Saudi Arabia,SAR,USD/SAR,35.1658,synthetic
+2021-01-01,SAU,Saudi Arabia,SAR,USD/SAR,34.7224,synthetic
+2021-02-01,SAU,Saudi Arabia,SAR,USD/SAR,34.6916,synthetic
+2021-03-01,SAU,Saudi Arabia,SAR,USD/SAR,33.569,synthetic
+2021-04-01,SAU,Saudi Arabia,SAR,USD/SAR,35.2005,synthetic
+2021-05-01,SAU,Saudi Arabia,SAR,USD/SAR,34.0915,synthetic
+2021-06-01,SAU,Saudi Arabia,SAR,USD/SAR,33.3355,synthetic
+2021-07-01,SAU,Saudi Arabia,SAR,USD/SAR,34.4787,synthetic
+2021-08-01,SAU,Saudi Arabia,SAR,USD/SAR,33.7674,synthetic
+2021-09-01,SAU,Saudi Arabia,SAR,USD/SAR,32.7989,synthetic
+2021-10-01,SAU,Saudi Arabia,SAR,USD/SAR,33.0294,synthetic
+2021-11-01,SAU,Saudi Arabia,SAR,USD/SAR,34.1224,synthetic
+2021-12-01,SAU,Saudi Arabia,SAR,USD/SAR,33.851,synthetic
+2022-01-01,SAU,Saudi Arabia,SAR,USD/SAR,32.8316,synthetic
+2022-02-01,SAU,Saudi Arabia,SAR,USD/SAR,31.7018,synthetic
+2022-03-01,SAU,Saudi Arabia,SAR,USD/SAR,31.6162,synthetic
+2022-04-01,SAU,Saudi Arabia,SAR,USD/SAR,30.8376,synthetic
+2022-05-01,SAU,Saudi Arabia,SAR,USD/SAR,29.9279,synthetic
+2022-06-01,SAU,Saudi Arabia,SAR,USD/SAR,30.3228,synthetic
+2022-07-01,SAU,Saudi Arabia,SAR,USD/SAR,29.92,synthetic
+2022-08-01,SAU,Saudi Arabia,SAR,USD/SAR,29.0526,synthetic
+2022-09-01,SAU,Saudi Arabia,SAR,USD/SAR,30.0995,synthetic
+2022-10-01,SAU,Saudi Arabia,SAR,USD/SAR,30.4229,synthetic
+2022-11-01,SAU,Saudi Arabia,SAR,USD/SAR,30.6395,synthetic
+2022-12-01,SAU,Saudi Arabia,SAR,USD/SAR,31.6464,synthetic
+2023-01-01,SAU,Saudi Arabia,SAR,USD/SAR,33.0323,synthetic
+2023-02-01,SAU,Saudi Arabia,SAR,USD/SAR,34.5836,synthetic
+2023-03-01,SAU,Saudi Arabia,SAR,USD/SAR,33.266,synthetic
+2023-04-01,SAU,Saudi Arabia,SAR,USD/SAR,33.0784,synthetic
+2023-05-01,SAU,Saudi Arabia,SAR,USD/SAR,32.6697,synthetic
+2023-06-01,SAU,Saudi Arabia,SAR,USD/SAR,33.3068,synthetic
+2023-07-01,SAU,Saudi Arabia,SAR,USD/SAR,32.8244,synthetic
+2023-08-01,SAU,Saudi Arabia,SAR,USD/SAR,34.5901,synthetic
+2023-09-01,SAU,Saudi Arabia,SAR,USD/SAR,35.96,synthetic
+2023-10-01,SAU,Saudi Arabia,SAR,USD/SAR,34.9703,synthetic
+2023-11-01,SAU,Saudi Arabia,SAR,USD/SAR,36.0339,synthetic
+2023-12-01,SAU,Saudi Arabia,SAR,USD/SAR,37.7954,synthetic
+2024-01-01,SAU,Saudi Arabia,SAR,USD/SAR,39.8229,synthetic
+2024-02-01,SAU,Saudi Arabia,SAR,USD/SAR,41.3426,synthetic
+2024-03-01,SAU,Saudi Arabia,SAR,USD/SAR,40.8507,synthetic
+2024-04-01,SAU,Saudi Arabia,SAR,USD/SAR,40.2119,synthetic
+2024-05-01,SAU,Saudi Arabia,SAR,USD/SAR,42.4036,synthetic
+2024-06-01,SAU,Saudi Arabia,SAR,USD/SAR,43.5259,synthetic
+2024-07-01,SAU,Saudi Arabia,SAR,USD/SAR,44.4393,synthetic
+2024-08-01,SAU,Saudi Arabia,SAR,USD/SAR,43.3271,synthetic
+2024-09-01,SAU,Saudi Arabia,SAR,USD/SAR,43.1073,synthetic
+2024-10-01,SAU,Saudi Arabia,SAR,USD/SAR,43.6568,synthetic
+2024-11-01,SAU,Saudi Arabia,SAR,USD/SAR,42.1253,synthetic
+2024-12-01,SAU,Saudi Arabia,SAR,USD/SAR,40.8702,synthetic
+2025-01-01,SAU,Saudi Arabia,SAR,USD/SAR,39.7639,synthetic
+2025-02-01,SAU,Saudi Arabia,SAR,USD/SAR,41.1432,synthetic
+2025-03-01,SAU,Saudi Arabia,SAR,USD/SAR,41.9609,synthetic
+2025-04-01,SAU,Saudi Arabia,SAR,USD/SAR,42.3618,synthetic
+2025-05-01,SAU,Saudi Arabia,SAR,USD/SAR,41.5313,synthetic
+2025-06-01,SAU,Saudi Arabia,SAR,USD/SAR,43.0547,synthetic
+2025-07-01,SAU,Saudi Arabia,SAR,USD/SAR,43.2385,synthetic
+2025-08-01,SAU,Saudi Arabia,SAR,USD/SAR,43.3912,synthetic
+2025-09-01,SAU,Saudi Arabia,SAR,USD/SAR,44.1283,synthetic
+2025-10-01,SAU,Saudi Arabia,SAR,USD/SAR,45.4051,synthetic
+2025-11-01,SAU,Saudi Arabia,SAR,USD/SAR,47.8577,synthetic
+2025-12-01,SAU,Saudi Arabia,SAR,USD/SAR,49.3768,synthetic
+2016-01-01,ARE,United Arab Emirates,AED,USD/AED,3.4507,synthetic
+2016-02-01,ARE,United Arab Emirates,AED,USD/AED,3.4163,synthetic
+2016-03-01,ARE,United Arab Emirates,AED,USD/AED,3.6101,synthetic
+2016-04-01,ARE,United Arab Emirates,AED,USD/AED,3.6267,synthetic
+2016-05-01,ARE,United Arab Emirates,AED,USD/AED,3.8263,synthetic
+2016-06-01,ARE,United Arab Emirates,AED,USD/AED,3.8629,synthetic
+2016-07-01,ARE,United Arab Emirates,AED,USD/AED,3.812,synthetic
+2016-08-01,ARE,United Arab Emirates,AED,USD/AED,3.9802,synthetic
+2016-09-01,ARE,United Arab Emirates,AED,USD/AED,4.0064,synthetic
+2016-10-01,ARE,United Arab Emirates,AED,USD/AED,4.1218,synthetic
+2016-11-01,ARE,United Arab Emirates,AED,USD/AED,4.0781,synthetic
+2016-12-01,ARE,United Arab Emirates,AED,USD/AED,4.2244,synthetic
+2017-01-01,ARE,United Arab Emirates,AED,USD/AED,4.0857,synthetic
+2017-02-01,ARE,United Arab Emirates,AED,USD/AED,4.0385,synthetic
+2017-03-01,ARE,United Arab Emirates,AED,USD/AED,4.0853,synthetic
+2017-04-01,ARE,United Arab Emirates,AED,USD/AED,4.0244,synthetic
+2017-05-01,ARE,United Arab Emirates,AED,USD/AED,3.8678,synthetic
+2017-06-01,ARE,United Arab Emirates,AED,USD/AED,3.7733,synthetic
+2017-07-01,ARE,United Arab Emirates,AED,USD/AED,3.97,synthetic
+2017-08-01,ARE,United Arab Emirates,AED,USD/AED,3.9668,synthetic
+2017-09-01,ARE,United Arab Emirates,AED,USD/AED,3.8287,synthetic
+2017-10-01,ARE,United Arab Emirates,AED,USD/AED,3.8741,synthetic
+2017-11-01,ARE,United Arab Emirates,AED,USD/AED,3.9898,synthetic
+2017-12-01,ARE,United Arab Emirates,AED,USD/AED,3.8382,synthetic
+2018-01-01,ARE,United Arab Emirates,AED,USD/AED,3.8701,synthetic
+2018-02-01,ARE,United Arab Emirates,AED,USD/AED,3.9719,synthetic
+2018-03-01,ARE,United Arab Emirates,AED,USD/AED,4.1651,synthetic
+2018-04-01,ARE,United Arab Emirates,AED,USD/AED,4.1524,synthetic
+2018-05-01,ARE,United Arab Emirates,AED,USD/AED,4.12,synthetic
+2018-06-01,ARE,United Arab Emirates,AED,USD/AED,4.2035,synthetic
+2018-07-01,ARE,United Arab Emirates,AED,USD/AED,4.4211,synthetic
+2018-08-01,ARE,United Arab Emirates,AED,USD/AED,4.2487,synthetic
+2018-09-01,ARE,United Arab Emirates,AED,USD/AED,4.3712,synthetic
+2018-10-01,ARE,United Arab Emirates,AED,USD/AED,4.4765,synthetic
+2018-11-01,ARE,United Arab Emirates,AED,USD/AED,4.4662,synthetic
+2018-12-01,ARE,United Arab Emirates,AED,USD/AED,4.6646,synthetic
+2019-01-01,ARE,United Arab Emirates,AED,USD/AED,4.914,synthetic
+2019-02-01,ARE,United Arab Emirates,AED,USD/AED,4.8149,synthetic
+2019-03-01,ARE,United Arab Emirates,AED,USD/AED,4.9672,synthetic
+2019-04-01,ARE,United Arab Emirates,AED,USD/AED,5.0386,synthetic
+2019-05-01,ARE,United Arab Emirates,AED,USD/AED,4.9575,synthetic
+2019-06-01,ARE,United Arab Emirates,AED,USD/AED,4.9667,synthetic
+2019-07-01,ARE,United Arab Emirates,AED,USD/AED,5.1162,synthetic
+2019-08-01,ARE,United Arab Emirates,AED,USD/AED,5.3888,synthetic
+2019-09-01,ARE,United Arab Emirates,AED,USD/AED,5.573,synthetic
+2019-10-01,ARE,United Arab Emirates,AED,USD/AED,5.4271,synthetic
+2019-11-01,ARE,United Arab Emirates,AED,USD/AED,5.262,synthetic
+2019-12-01,ARE,United Arab Emirates,AED,USD/AED,5.5579,synthetic
+2020-01-01,ARE,United Arab Emirates,AED,USD/AED,5.4099,synthetic
+2020-02-01,ARE,United Arab Emirates,AED,USD/AED,5.5225,synthetic
+2020-03-01,ARE,United Arab Emirates,AED,USD/AED,5.3141,synthetic
+2020-04-01,ARE,United Arab Emirates,AED,USD/AED,5.1869,synthetic
+2020-05-01,ARE,United Arab Emirates,AED,USD/AED,5.0819,synthetic
+2020-06-01,ARE,United Arab Emirates,AED,USD/AED,5.2686,synthetic
+2020-07-01,ARE,United Arab Emirates,AED,USD/AED,5.2274,synthetic
+2020-08-01,ARE,United Arab Emirates,AED,USD/AED,5.1076,synthetic
+2020-09-01,ARE,United Arab Emirates,AED,USD/AED,5.2055,synthetic
+2020-10-01,ARE,United Arab Emirates,AED,USD/AED,5.4456,synthetic
+2020-11-01,ARE,United Arab Emirates,AED,USD/AED,5.6098,synthetic
+2020-12-01,ARE,United Arab Emirates,AED,USD/AED,5.7185,synthetic
+2021-01-01,ARE,United Arab Emirates,AED,USD/AED,5.7746,synthetic
+2021-02-01,ARE,United Arab Emirates,AED,USD/AED,5.5632,synthetic
+2021-03-01,ARE,United Arab Emirates,AED,USD/AED,5.3749,synthetic
+2021-04-01,ARE,United Arab Emirates,AED,USD/AED,5.4099,synthetic
+2021-05-01,ARE,United Arab Emirates,AED,USD/AED,5.6306,synthetic
+2021-06-01,ARE,United Arab Emirates,AED,USD/AED,5.7813,synthetic
+2021-07-01,ARE,United Arab Emirates,AED,USD/AED,5.8883,synthetic
+2021-08-01,ARE,United Arab Emirates,AED,USD/AED,6.0349,synthetic
+2021-09-01,ARE,United Arab Emirates,AED,USD/AED,5.8978,synthetic
+2021-10-01,ARE,United Arab Emirates,AED,USD/AED,5.9442,synthetic
+2021-11-01,ARE,United Arab Emirates,AED,USD/AED,5.8248,synthetic
+2021-12-01,ARE,United Arab Emirates,AED,USD/AED,6.1049,synthetic
+2022-01-01,ARE,United Arab Emirates,AED,USD/AED,6.1609,synthetic
+2022-02-01,ARE,United Arab Emirates,AED,USD/AED,6.0369,synthetic
+2022-03-01,ARE,United Arab Emirates,AED,USD/AED,5.8525,synthetic
+2022-04-01,ARE,United Arab Emirates,AED,USD/AED,6.1351,synthetic
+2022-05-01,ARE,United Arab Emirates,AED,USD/AED,5.9898,synthetic
+2022-06-01,ARE,United Arab Emirates,AED,USD/AED,5.9336,synthetic
+2022-07-01,ARE,United Arab Emirates,AED,USD/AED,6.0728,synthetic
+2022-08-01,ARE,United Arab Emirates,AED,USD/AED,6.1137,synthetic
+2022-09-01,ARE,United Arab Emirates,AED,USD/AED,6.1765,synthetic
+2022-10-01,ARE,United Arab Emirates,AED,USD/AED,6.4189,synthetic
+2022-11-01,ARE,United Arab Emirates,AED,USD/AED,6.6183,synthetic
+2022-12-01,ARE,United Arab Emirates,AED,USD/AED,6.5894,synthetic
+2023-01-01,ARE,United Arab Emirates,AED,USD/AED,6.5529,synthetic
+2023-02-01,ARE,United Arab Emirates,AED,USD/AED,6.6151,synthetic
+2023-03-01,ARE,United Arab Emirates,AED,USD/AED,6.9145,synthetic
+2023-04-01,ARE,United Arab Emirates,AED,USD/AED,7.1881,synthetic
+2023-05-01,ARE,United Arab Emirates,AED,USD/AED,7.3044,synthetic
+2023-06-01,ARE,United Arab Emirates,AED,USD/AED,7.7106,synthetic
+2023-07-01,ARE,United Arab Emirates,AED,USD/AED,8.1008,synthetic
+2023-08-01,ARE,United Arab Emirates,AED,USD/AED,8.1729,synthetic
+2023-09-01,ARE,United Arab Emirates,AED,USD/AED,8.6171,synthetic
+2023-10-01,ARE,United Arab Emirates,AED,USD/AED,8.6198,synthetic
+2023-11-01,ARE,United Arab Emirates,AED,USD/AED,9.1349,synthetic
+2023-12-01,ARE,United Arab Emirates,AED,USD/AED,8.7775,synthetic
+2024-01-01,ARE,United Arab Emirates,AED,USD/AED,8.5259,synthetic
+2024-02-01,ARE,United Arab Emirates,AED,USD/AED,8.516,synthetic
+2024-03-01,ARE,United Arab Emirates,AED,USD/AED,8.5521,synthetic
+2024-04-01,ARE,United Arab Emirates,AED,USD/AED,8.7711,synthetic
+2024-05-01,ARE,United Arab Emirates,AED,USD/AED,8.9321,synthetic
+2024-06-01,ARE,United Arab Emirates,AED,USD/AED,8.7723,synthetic
+2024-07-01,ARE,United Arab Emirates,AED,USD/AED,8.6147,synthetic
+2024-08-01,ARE,United Arab Emirates,AED,USD/AED,8.6672,synthetic
+2024-09-01,ARE,United Arab Emirates,AED,USD/AED,8.6376,synthetic
+2024-10-01,ARE,United Arab Emirates,AED,USD/AED,8.7647,synthetic
+2024-11-01,ARE,United Arab Emirates,AED,USD/AED,8.6846,synthetic
+2024-12-01,ARE,United Arab Emirates,AED,USD/AED,8.4595,synthetic
+2025-01-01,ARE,United Arab Emirates,AED,USD/AED,8.3136,synthetic
+2025-02-01,ARE,United Arab Emirates,AED,USD/AED,8.0715,synthetic
+2025-03-01,ARE,United Arab Emirates,AED,USD/AED,8.1263,synthetic
+2025-04-01,ARE,United Arab Emirates,AED,USD/AED,8.2472,synthetic
+2025-05-01,ARE,United Arab Emirates,AED,USD/AED,8.2926,synthetic
+2025-06-01,ARE,United Arab Emirates,AED,USD/AED,8.0918,synthetic
+2025-07-01,ARE,United Arab Emirates,AED,USD/AED,7.9858,synthetic
+2025-08-01,ARE,United Arab Emirates,AED,USD/AED,8.0608,synthetic
+2025-09-01,ARE,United Arab Emirates,AED,USD/AED,8.0521,synthetic
+2025-10-01,ARE,United Arab Emirates,AED,USD/AED,8.5093,synthetic
+2025-11-01,ARE,United Arab Emirates,AED,USD/AED,8.3789,synthetic
+2025-12-01,ARE,United Arab Emirates,AED,USD/AED,8.2085,synthetic
+2016-01-01,OMN,Oman,OMR,USD/OMR,13.952,synthetic
+2016-02-01,OMN,Oman,OMR,USD/OMR,14.0503,synthetic
+2016-03-01,OMN,Oman,OMR,USD/OMR,14.7273,synthetic
+2016-04-01,OMN,Oman,OMR,USD/OMR,15.3591,synthetic
+2016-05-01,OMN,Oman,OMR,USD/OMR,14.9624,synthetic
+2016-06-01,OMN,Oman,OMR,USD/OMR,14.918,synthetic
+2016-07-01,OMN,Oman,OMR,USD/OMR,14.8605,synthetic
+2016-08-01,OMN,Oman,OMR,USD/OMR,14.6913,synthetic
+2016-09-01,OMN,Oman,OMR,USD/OMR,14.5575,synthetic
+2016-10-01,OMN,Oman,OMR,USD/OMR,15.2977,synthetic
+2016-11-01,OMN,Oman,OMR,USD/OMR,15.1038,synthetic
+2016-12-01,OMN,Oman,OMR,USD/OMR,15.4558,synthetic
+2017-01-01,OMN,Oman,OMR,USD/OMR,15.6074,synthetic
+2017-02-01,OMN,Oman,OMR,USD/OMR,16.3561,synthetic
+2017-03-01,OMN,Oman,OMR,USD/OMR,17.072,synthetic
+2017-04-01,OMN,Oman,OMR,USD/OMR,16.5719,synthetic
+2017-05-01,OMN,Oman,OMR,USD/OMR,16.0938,synthetic
+2017-06-01,OMN,Oman,OMR,USD/OMR,16.8729,synthetic
+2017-07-01,OMN,Oman,OMR,USD/OMR,17.116,synthetic
+2017-08-01,OMN,Oman,OMR,USD/OMR,16.6626,synthetic
+2017-09-01,OMN,Oman,OMR,USD/OMR,17.5445,synthetic
+2017-10-01,OMN,Oman,OMR,USD/OMR,17.1653,synthetic
+2017-11-01,OMN,Oman,OMR,USD/OMR,17.9321,synthetic
+2017-12-01,OMN,Oman,OMR,USD/OMR,18.5196,synthetic
+2018-01-01,OMN,Oman,OMR,USD/OMR,19.0707,synthetic
+2018-02-01,OMN,Oman,OMR,USD/OMR,19.6781,synthetic
+2018-03-01,OMN,Oman,OMR,USD/OMR,19.8536,synthetic
+2018-04-01,OMN,Oman,OMR,USD/OMR,19.561,synthetic
+2018-05-01,OMN,Oman,OMR,USD/OMR,20.0738,synthetic
+2018-06-01,OMN,Oman,OMR,USD/OMR,20.4138,synthetic
+2018-07-01,OMN,Oman,OMR,USD/OMR,21.4455,synthetic
+2018-08-01,OMN,Oman,OMR,USD/OMR,20.9993,synthetic
+2018-09-01,OMN,Oman,OMR,USD/OMR,22.2517,synthetic
+2018-10-01,OMN,Oman,OMR,USD/OMR,21.496,synthetic
+2018-11-01,OMN,Oman,OMR,USD/OMR,20.6637,synthetic
+2018-12-01,OMN,Oman,OMR,USD/OMR,21.8955,synthetic
+2019-01-01,OMN,Oman,OMR,USD/OMR,21.7123,synthetic
+2019-02-01,OMN,Oman,OMR,USD/OMR,22.1942,synthetic
+2019-03-01,OMN,Oman,OMR,USD/OMR,21.6783,synthetic
+2019-04-01,OMN,Oman,OMR,USD/OMR,22.5933,synthetic
+2019-05-01,OMN,Oman,OMR,USD/OMR,22.9292,synthetic
+2019-06-01,OMN,Oman,OMR,USD/OMR,22.1281,synthetic
+2019-07-01,OMN,Oman,OMR,USD/OMR,22.1027,synthetic
+2019-08-01,OMN,Oman,OMR,USD/OMR,23.3121,synthetic
+2019-09-01,OMN,Oman,OMR,USD/OMR,24.4513,synthetic
+2019-10-01,OMN,Oman,OMR,USD/OMR,23.7675,synthetic
+2019-11-01,OMN,Oman,OMR,USD/OMR,24.0961,synthetic
+2019-12-01,OMN,Oman,OMR,USD/OMR,23.7855,synthetic
+2020-01-01,OMN,Oman,OMR,USD/OMR,24.3203,synthetic
+2020-02-01,OMN,Oman,OMR,USD/OMR,25.2056,synthetic
+2020-03-01,OMN,Oman,OMR,USD/OMR,25.4369,synthetic
+2020-04-01,OMN,Oman,OMR,USD/OMR,25.1319,synthetic
+2020-05-01,OMN,Oman,OMR,USD/OMR,25.401,synthetic
+2020-06-01,OMN,Oman,OMR,USD/OMR,25.7902,synthetic
+2020-07-01,OMN,Oman,OMR,USD/OMR,26.6462,synthetic
+2020-08-01,OMN,Oman,OMR,USD/OMR,26.9433,synthetic
+2020-09-01,OMN,Oman,OMR,USD/OMR,26.0202,synthetic
+2020-10-01,OMN,Oman,OMR,USD/OMR,26.3043,synthetic
+2020-11-01,OMN,Oman,OMR,USD/OMR,26.9452,synthetic
+2020-12-01,OMN,Oman,OMR,USD/OMR,26.0805,synthetic
+2021-01-01,OMN,Oman,OMR,USD/OMR,27.1187,synthetic
+2021-02-01,OMN,Oman,OMR,USD/OMR,28.3687,synthetic
+2021-03-01,OMN,Oman,OMR,USD/OMR,29.261,synthetic
+2021-04-01,OMN,Oman,OMR,USD/OMR,30.1901,synthetic
+2021-05-01,OMN,Oman,OMR,USD/OMR,31.5389,synthetic
+2021-06-01,OMN,Oman,OMR,USD/OMR,30.5951,synthetic
+2021-07-01,OMN,Oman,OMR,USD/OMR,32.4222,synthetic
+2021-08-01,OMN,Oman,OMR,USD/OMR,33.9023,synthetic
+2021-09-01,OMN,Oman,OMR,USD/OMR,34.7909,synthetic
+2021-10-01,OMN,Oman,OMR,USD/OMR,33.8311,synthetic
+2021-11-01,OMN,Oman,OMR,USD/OMR,34.3581,synthetic
+2021-12-01,OMN,Oman,OMR,USD/OMR,33.6601,synthetic
+2022-01-01,OMN,Oman,OMR,USD/OMR,34.6445,synthetic
+2022-02-01,OMN,Oman,OMR,USD/OMR,35.0521,synthetic
+2022-03-01,OMN,Oman,OMR,USD/OMR,33.9776,synthetic
+2022-04-01,OMN,Oman,OMR,USD/OMR,34.1892,synthetic
+2022-05-01,OMN,Oman,OMR,USD/OMR,35.7486,synthetic
+2022-06-01,OMN,Oman,OMR,USD/OMR,34.5538,synthetic
+2022-07-01,OMN,Oman,OMR,USD/OMR,35.44,synthetic
+2022-08-01,OMN,Oman,OMR,USD/OMR,36.6267,synthetic
+2022-09-01,OMN,Oman,OMR,USD/OMR,38.7958,synthetic
+2022-10-01,OMN,Oman,OMR,USD/OMR,40.6439,synthetic
+2022-11-01,OMN,Oman,OMR,USD/OMR,40.2885,synthetic
+2022-12-01,OMN,Oman,OMR,USD/OMR,41.4356,synthetic
+2023-01-01,OMN,Oman,OMR,USD/OMR,42.2037,synthetic
+2023-02-01,OMN,Oman,OMR,USD/OMR,43.7224,synthetic
+2023-03-01,OMN,Oman,OMR,USD/OMR,42.8552,synthetic
+2023-04-01,OMN,Oman,OMR,USD/OMR,42.6589,synthetic
+2023-05-01,OMN,Oman,OMR,USD/OMR,43.2571,synthetic
+2023-06-01,OMN,Oman,OMR,USD/OMR,45.0782,synthetic
+2023-07-01,OMN,Oman,OMR,USD/OMR,47.7366,synthetic
+2023-08-01,OMN,Oman,OMR,USD/OMR,46.9739,synthetic
+2023-09-01,OMN,Oman,OMR,USD/OMR,48.0308,synthetic
+2023-10-01,OMN,Oman,OMR,USD/OMR,48.8933,synthetic
+2023-11-01,OMN,Oman,OMR,USD/OMR,47.9961,synthetic
+2023-12-01,OMN,Oman,OMR,USD/OMR,48.6144,synthetic
+2024-01-01,OMN,Oman,OMR,USD/OMR,48.5148,synthetic
+2024-02-01,OMN,Oman,OMR,USD/OMR,47.4168,synthetic
+2024-03-01,OMN,Oman,OMR,USD/OMR,49.2222,synthetic
+2024-04-01,OMN,Oman,OMR,USD/OMR,50.566,synthetic
+2024-05-01,OMN,Oman,OMR,USD/OMR,50.9912,synthetic
+2024-06-01,OMN,Oman,OMR,USD/OMR,53.1809,synthetic
+2024-07-01,OMN,Oman,OMR,USD/OMR,55.341,synthetic
+2024-08-01,OMN,Oman,OMR,USD/OMR,58.5029,synthetic
+2024-09-01,OMN,Oman,OMR,USD/OMR,60.892,synthetic
+2024-10-01,OMN,Oman,OMR,USD/OMR,60.5393,synthetic
+2024-11-01,OMN,Oman,OMR,USD/OMR,60.3699,synthetic
+2024-12-01,OMN,Oman,OMR,USD/OMR,61.1665,synthetic
+2025-01-01,OMN,Oman,OMR,USD/OMR,62.1939,synthetic
+2025-02-01,OMN,Oman,OMR,USD/OMR,63.3185,synthetic
+2025-03-01,OMN,Oman,OMR,USD/OMR,65.4411,synthetic
+2025-04-01,OMN,Oman,OMR,USD/OMR,67.8965,synthetic
+2025-05-01,OMN,Oman,OMR,USD/OMR,69.5284,synthetic
+2025-06-01,OMN,Oman,OMR,USD/OMR,67.9733,synthetic
+2025-07-01,OMN,Oman,OMR,USD/OMR,72.0438,synthetic
+2025-08-01,OMN,Oman,OMR,USD/OMR,71.742,synthetic
+2025-09-01,OMN,Oman,OMR,USD/OMR,72.8673,synthetic
+2025-10-01,OMN,Oman,OMR,USD/OMR,73.5996,synthetic
+2025-11-01,OMN,Oman,OMR,USD/OMR,74.9569,synthetic
+2025-12-01,OMN,Oman,OMR,USD/OMR,75.5229,synthetic
+2016-01-01,KEN,Kenya,KES,USD/KES,21.2955,synthetic
+2016-02-01,KEN,Kenya,KES,USD/KES,21.8567,synthetic
+2016-03-01,KEN,Kenya,KES,USD/KES,21.3329,synthetic
+2016-04-01,KEN,Kenya,KES,USD/KES,21.262,synthetic
+2016-05-01,KEN,Kenya,KES,USD/KES,22.0529,synthetic
+2016-06-01,KEN,Kenya,KES,USD/KES,22.4904,synthetic
+2016-07-01,KEN,Kenya,KES,USD/KES,22.5726,synthetic
+2016-08-01,KEN,Kenya,KES,USD/KES,23.8798,synthetic
+2016-09-01,KEN,Kenya,KES,USD/KES,24.5622,synthetic
+2016-10-01,KEN,Kenya,KES,USD/KES,24.8401,synthetic
+2016-11-01,KEN,Kenya,KES,USD/KES,24.081,synthetic
+2016-12-01,KEN,Kenya,KES,USD/KES,23.6382,synthetic
+2017-01-01,KEN,Kenya,KES,USD/KES,22.7197,synthetic
+2017-02-01,KEN,Kenya,KES,USD/KES,22.1025,synthetic
+2017-03-01,KEN,Kenya,KES,USD/KES,21.8281,synthetic
+2017-04-01,KEN,Kenya,KES,USD/KES,21.1511,synthetic
+2017-05-01,KEN,Kenya,KES,USD/KES,21.9974,synthetic
+2017-06-01,KEN,Kenya,KES,USD/KES,21.5983,synthetic
+2017-07-01,KEN,Kenya,KES,USD/KES,22.397,synthetic
+2017-08-01,KEN,Kenya,KES,USD/KES,23.0077,synthetic
+2017-09-01,KEN,Kenya,KES,USD/KES,23.6201,synthetic
+2017-10-01,KEN,Kenya,KES,USD/KES,25.0125,synthetic
+2017-11-01,KEN,Kenya,KES,USD/KES,25.7556,synthetic
+2017-12-01,KEN,Kenya,KES,USD/KES,26.9612,synthetic
+2018-01-01,KEN,Kenya,KES,USD/KES,28.0478,synthetic
+2018-02-01,KEN,Kenya,KES,USD/KES,27.2462,synthetic
+2018-03-01,KEN,Kenya,KES,USD/KES,27.7375,synthetic
+2018-04-01,KEN,Kenya,KES,USD/KES,29.3874,synthetic
+2018-05-01,KEN,Kenya,KES,USD/KES,28.4408,synthetic
+2018-06-01,KEN,Kenya,KES,USD/KES,29.3797,synthetic
+2018-07-01,KEN,Kenya,KES,USD/KES,28.6076,synthetic
+2018-08-01,KEN,Kenya,KES,USD/KES,29.5409,synthetic
+2018-09-01,KEN,Kenya,KES,USD/KES,29.803,synthetic
+2018-10-01,KEN,Kenya,KES,USD/KES,29.918,synthetic
+2018-11-01,KEN,Kenya,KES,USD/KES,29.4907,synthetic
+2018-12-01,KEN,Kenya,KES,USD/KES,30.5818,synthetic
+2019-01-01,KEN,Kenya,KES,USD/KES,30.7488,synthetic
+2019-02-01,KEN,Kenya,KES,USD/KES,32.36,synthetic
+2019-03-01,KEN,Kenya,KES,USD/KES,31.5152,synthetic
+2019-04-01,KEN,Kenya,KES,USD/KES,30.4276,synthetic
+2019-05-01,KEN,Kenya,KES,USD/KES,29.804,synthetic
+2019-06-01,KEN,Kenya,KES,USD/KES,29.6248,synthetic
+2019-07-01,KEN,Kenya,KES,USD/KES,28.9894,synthetic
+2019-08-01,KEN,Kenya,KES,USD/KES,28.6593,synthetic
+2019-09-01,KEN,Kenya,KES,USD/KES,30.2899,synthetic
+2019-10-01,KEN,Kenya,KES,USD/KES,31.2409,synthetic
+2019-11-01,KEN,Kenya,KES,USD/KES,32.4503,synthetic
+2019-12-01,KEN,Kenya,KES,USD/KES,31.6701,synthetic
+2020-01-01,KEN,Kenya,KES,USD/KES,30.7342,synthetic
+2020-02-01,KEN,Kenya,KES,USD/KES,29.8222,synthetic
+2020-03-01,KEN,Kenya,KES,USD/KES,29.68,synthetic
+2020-04-01,KEN,Kenya,KES,USD/KES,30.6373,synthetic
+2020-05-01,KEN,Kenya,KES,USD/KES,32.2706,synthetic
+2020-06-01,KEN,Kenya,KES,USD/KES,33.172,synthetic
+2020-07-01,KEN,Kenya,KES,USD/KES,34.1418,synthetic
+2020-08-01,KEN,Kenya,KES,USD/KES,33.7688,synthetic
+2020-09-01,KEN,Kenya,KES,USD/KES,35.4786,synthetic
+2020-10-01,KEN,Kenya,KES,USD/KES,35.793,synthetic
+2020-11-01,KEN,Kenya,KES,USD/KES,37.0167,synthetic
+2020-12-01,KEN,Kenya,KES,USD/KES,38.0466,synthetic
+2021-01-01,KEN,Kenya,KES,USD/KES,37.903,synthetic
+2021-02-01,KEN,Kenya,KES,USD/KES,38.3197,synthetic
+2021-03-01,KEN,Kenya,KES,USD/KES,40.3735,synthetic
+2021-04-01,KEN,Kenya,KES,USD/KES,40.9311,synthetic
+2021-05-01,KEN,Kenya,KES,USD/KES,41.1048,synthetic
+2021-06-01,KEN,Kenya,KES,USD/KES,40.0141,synthetic
+2021-07-01,KEN,Kenya,KES,USD/KES,38.5497,synthetic
+2021-08-01,KEN,Kenya,KES,USD/KES,38.7739,synthetic
+2021-09-01,KEN,Kenya,KES,USD/KES,39.1301,synthetic
+2021-10-01,KEN,Kenya,KES,USD/KES,38.3805,synthetic
+2021-11-01,KEN,Kenya,KES,USD/KES,40.5928,synthetic
+2021-12-01,KEN,Kenya,KES,USD/KES,39.6362,synthetic
+2022-01-01,KEN,Kenya,KES,USD/KES,40.2099,synthetic
+2022-02-01,KEN,Kenya,KES,USD/KES,40.8318,synthetic
+2022-03-01,KEN,Kenya,KES,USD/KES,40.5404,synthetic
+2022-04-01,KEN,Kenya,KES,USD/KES,42.141,synthetic
+2022-05-01,KEN,Kenya,KES,USD/KES,40.4664,synthetic
+2022-06-01,KEN,Kenya,KES,USD/KES,38.8913,synthetic
+2022-07-01,KEN,Kenya,KES,USD/KES,38.3865,synthetic
+2022-08-01,KEN,Kenya,KES,USD/KES,40.2671,synthetic
+2022-09-01,KEN,Kenya,KES,USD/KES,38.8782,synthetic
+2022-10-01,KEN,Kenya,KES,USD/KES,39.1231,synthetic
+2022-11-01,KEN,Kenya,KES,USD/KES,37.9098,synthetic
+2022-12-01,KEN,Kenya,KES,USD/KES,38.9959,synthetic
+2023-01-01,KEN,Kenya,KES,USD/KES,40.6134,synthetic
+2023-02-01,KEN,Kenya,KES,USD/KES,39.0542,synthetic
+2023-03-01,KEN,Kenya,KES,USD/KES,37.5608,synthetic
+2023-04-01,KEN,Kenya,KES,USD/KES,38.4582,synthetic
+2023-05-01,KEN,Kenya,KES,USD/KES,40.2917,synthetic
+2023-06-01,KEN,Kenya,KES,USD/KES,41.6378,synthetic
+2023-07-01,KEN,Kenya,KES,USD/KES,43.1301,synthetic
+2023-08-01,KEN,Kenya,KES,USD/KES,45.6435,synthetic
+2023-09-01,KEN,Kenya,KES,USD/KES,44.1464,synthetic
+2023-10-01,KEN,Kenya,KES,USD/KES,44.8739,synthetic
+2023-11-01,KEN,Kenya,KES,USD/KES,46.2304,synthetic
+2023-12-01,KEN,Kenya,KES,USD/KES,44.4386,synthetic
+2024-01-01,KEN,Kenya,KES,USD/KES,46.2248,synthetic
+2024-02-01,KEN,Kenya,KES,USD/KES,48.6897,synthetic
+2024-03-01,KEN,Kenya,KES,USD/KES,47.7348,synthetic
+2024-04-01,KEN,Kenya,KES,USD/KES,46.552,synthetic
+2024-05-01,KEN,Kenya,KES,USD/KES,44.9792,synthetic
+2024-06-01,KEN,Kenya,KES,USD/KES,45.6271,synthetic
+2024-07-01,KEN,Kenya,KES,USD/KES,45.0655,synthetic
+2024-08-01,KEN,Kenya,KES,USD/KES,45.3069,synthetic
+2024-09-01,KEN,Kenya,KES,USD/KES,47.3389,synthetic
+2024-10-01,KEN,Kenya,KES,USD/KES,48.1895,synthetic
+2024-11-01,KEN,Kenya,KES,USD/KES,49.7512,synthetic
+2024-12-01,KEN,Kenya,KES,USD/KES,50.5092,synthetic
+2025-01-01,KEN,Kenya,KES,USD/KES,53.0146,synthetic
+2025-02-01,KEN,Kenya,KES,USD/KES,52.6293,synthetic
+2025-03-01,KEN,Kenya,KES,USD/KES,54.6599,synthetic
+2025-04-01,KEN,Kenya,KES,USD/KES,55.1038,synthetic
+2025-05-01,KEN,Kenya,KES,USD/KES,54.4075,synthetic
+2025-06-01,KEN,Kenya,KES,USD/KES,57.4011,synthetic
+2025-07-01,KEN,Kenya,KES,USD/KES,56.9006,synthetic
+2025-08-01,KEN,Kenya,KES,USD/KES,55.6313,synthetic
+2025-09-01,KEN,Kenya,KES,USD/KES,53.7431,synthetic
+2025-10-01,KEN,Kenya,KES,USD/KES,54.8156,synthetic
+2025-11-01,KEN,Kenya,KES,USD/KES,57.5677,synthetic
+2025-12-01,KEN,Kenya,KES,USD/KES,60.9308,synthetic
+2016-01-01,ZAF,South Africa,ZAR,USD/ZAR,26.9297,synthetic
+2016-02-01,ZAF,South Africa,ZAR,USD/ZAR,27.9182,synthetic
+2016-03-01,ZAF,South Africa,ZAR,USD/ZAR,27.4419,synthetic
+2016-04-01,ZAF,South Africa,ZAR,USD/ZAR,27.0589,synthetic
+2016-05-01,ZAF,South Africa,ZAR,USD/ZAR,26.1255,synthetic
+2016-06-01,ZAF,South Africa,ZAR,USD/ZAR,27.3966,synthetic
+2016-07-01,ZAF,South Africa,ZAR,USD/ZAR,27.3094,synthetic
+2016-08-01,ZAF,South Africa,ZAR,USD/ZAR,27.1531,synthetic
+2016-09-01,ZAF,South Africa,ZAR,USD/ZAR,28.0781,synthetic
+2016-10-01,ZAF,South Africa,ZAR,USD/ZAR,27.1574,synthetic
+2016-11-01,ZAF,South Africa,ZAR,USD/ZAR,26.3825,synthetic
+2016-12-01,ZAF,South Africa,ZAR,USD/ZAR,25.8126,synthetic
+2017-01-01,ZAF,South Africa,ZAR,USD/ZAR,25.3704,synthetic
+2017-02-01,ZAF,South Africa,ZAR,USD/ZAR,24.8804,synthetic
+2017-03-01,ZAF,South Africa,ZAR,USD/ZAR,26.1468,synthetic
+2017-04-01,ZAF,South Africa,ZAR,USD/ZAR,27.4018,synthetic
+2017-05-01,ZAF,South Africa,ZAR,USD/ZAR,28.6238,synthetic
+2017-06-01,ZAF,South Africa,ZAR,USD/ZAR,28.1625,synthetic
+2017-07-01,ZAF,South Africa,ZAR,USD/ZAR,28.8929,synthetic
+2017-08-01,ZAF,South Africa,ZAR,USD/ZAR,29.7911,synthetic
+2017-09-01,ZAF,South Africa,ZAR,USD/ZAR,30.3833,synthetic
+2017-10-01,ZAF,South Africa,ZAR,USD/ZAR,30.3358,synthetic
+2017-11-01,ZAF,South Africa,ZAR,USD/ZAR,30.8331,synthetic
+2017-12-01,ZAF,South Africa,ZAR,USD/ZAR,32.4878,synthetic
+2018-01-01,ZAF,South Africa,ZAR,USD/ZAR,33.3412,synthetic
+2018-02-01,ZAF,South Africa,ZAR,USD/ZAR,32.0276,synthetic
+2018-03-01,ZAF,South Africa,ZAR,USD/ZAR,32.4557,synthetic
+2018-04-01,ZAF,South Africa,ZAR,USD/ZAR,31.3025,synthetic
+2018-05-01,ZAF,South Africa,ZAR,USD/ZAR,32.0738,synthetic
+2018-06-01,ZAF,South Africa,ZAR,USD/ZAR,31.8605,synthetic
+2018-07-01,ZAF,South Africa,ZAR,USD/ZAR,31.672,synthetic
+2018-08-01,ZAF,South Africa,ZAR,USD/ZAR,32.0198,synthetic
+2018-09-01,ZAF,South Africa,ZAR,USD/ZAR,31.8857,synthetic
+2018-10-01,ZAF,South Africa,ZAR,USD/ZAR,32.4684,synthetic
+2018-11-01,ZAF,South Africa,ZAR,USD/ZAR,33.082,synthetic
+2018-12-01,ZAF,South Africa,ZAR,USD/ZAR,34.8894,synthetic
+2019-01-01,ZAF,South Africa,ZAR,USD/ZAR,36.5156,synthetic
+2019-02-01,ZAF,South Africa,ZAR,USD/ZAR,36.9021,synthetic
+2019-03-01,ZAF,South Africa,ZAR,USD/ZAR,38.9232,synthetic
+2019-04-01,ZAF,South Africa,ZAR,USD/ZAR,40.8851,synthetic
+2019-05-01,ZAF,South Africa,ZAR,USD/ZAR,40.6339,synthetic
+2019-06-01,ZAF,South Africa,ZAR,USD/ZAR,39.7333,synthetic
+2019-07-01,ZAF,South Africa,ZAR,USD/ZAR,39.5724,synthetic
+2019-08-01,ZAF,South Africa,ZAR,USD/ZAR,38.8938,synthetic
+2019-09-01,ZAF,South Africa,ZAR,USD/ZAR,39.7492,synthetic
+2019-10-01,ZAF,South Africa,ZAR,USD/ZAR,38.5442,synthetic
+2019-11-01,ZAF,South Africa,ZAR,USD/ZAR,37.4975,synthetic
+2019-12-01,ZAF,South Africa,ZAR,USD/ZAR,36.5679,synthetic
+2020-01-01,ZAF,South Africa,ZAR,USD/ZAR,35.6073,synthetic
+2020-02-01,ZAF,South Africa,ZAR,USD/ZAR,34.4141,synthetic
+2020-03-01,ZAF,South Africa,ZAR,USD/ZAR,33.554,synthetic
+2020-04-01,ZAF,South Africa,ZAR,USD/ZAR,35.1315,synthetic
+2020-05-01,ZAF,South Africa,ZAR,USD/ZAR,34.8306,synthetic
+2020-06-01,ZAF,South Africa,ZAR,USD/ZAR,34.7189,synthetic
+2020-07-01,ZAF,South Africa,ZAR,USD/ZAR,36.1964,synthetic
+2020-08-01,ZAF,South Africa,ZAR,USD/ZAR,38.0506,synthetic
+2020-09-01,ZAF,South Africa,ZAR,USD/ZAR,36.9968,synthetic
+2020-10-01,ZAF,South Africa,ZAR,USD/ZAR,38.5104,synthetic
+2020-11-01,ZAF,South Africa,ZAR,USD/ZAR,39.2662,synthetic
+2020-12-01,ZAF,South Africa,ZAR,USD/ZAR,39.3502,synthetic
+2021-01-01,ZAF,South Africa,ZAR,USD/ZAR,38.0385,synthetic
+2021-02-01,ZAF,South Africa,ZAR,USD/ZAR,38.7105,synthetic
+2021-03-01,ZAF,South Africa,ZAR,USD/ZAR,37.3668,synthetic
+2021-04-01,ZAF,South Africa,ZAR,USD/ZAR,39.0166,synthetic
+2021-05-01,ZAF,South Africa,ZAR,USD/ZAR,38.9183,synthetic
+2021-06-01,ZAF,South Africa,ZAR,USD/ZAR,38.9758,synthetic
+2021-07-01,ZAF,South Africa,ZAR,USD/ZAR,38.1944,synthetic
+2021-08-01,ZAF,South Africa,ZAR,USD/ZAR,39.3552,synthetic
+2021-09-01,ZAF,South Africa,ZAR,USD/ZAR,41.6659,synthetic
+2021-10-01,ZAF,South Africa,ZAR,USD/ZAR,41.289,synthetic
+2021-11-01,ZAF,South Africa,ZAR,USD/ZAR,43.3535,synthetic
+2021-12-01,ZAF,South Africa,ZAR,USD/ZAR,41.7637,synthetic
+2022-01-01,ZAF,South Africa,ZAR,USD/ZAR,43.0235,synthetic
+2022-02-01,ZAF,South Africa,ZAR,USD/ZAR,42.7897,synthetic
+2022-03-01,ZAF,South Africa,ZAR,USD/ZAR,43.3695,synthetic
+2022-04-01,ZAF,South Africa,ZAR,USD/ZAR,43.7243,synthetic
+2022-05-01,ZAF,South Africa,ZAR,USD/ZAR,45.3557,synthetic
+2022-06-01,ZAF,South Africa,ZAR,USD/ZAR,45.4065,synthetic
+2022-07-01,ZAF,South Africa,ZAR,USD/ZAR,46.6741,synthetic
+2022-08-01,ZAF,South Africa,ZAR,USD/ZAR,47.8922,synthetic
+2022-09-01,ZAF,South Africa,ZAR,USD/ZAR,48.3014,synthetic
+2022-10-01,ZAF,South Africa,ZAR,USD/ZAR,50.4623,synthetic
+2022-11-01,ZAF,South Africa,ZAR,USD/ZAR,50.6921,synthetic
+2022-12-01,ZAF,South Africa,ZAR,USD/ZAR,51.1566,synthetic
+2023-01-01,ZAF,South Africa,ZAR,USD/ZAR,52.5037,synthetic
+2023-02-01,ZAF,South Africa,ZAR,USD/ZAR,51.7568,synthetic
+2023-03-01,ZAF,South Africa,ZAR,USD/ZAR,52.6068,synthetic
+2023-04-01,ZAF,South Africa,ZAR,USD/ZAR,50.7798,synthetic
+2023-05-01,ZAF,South Africa,ZAR,USD/ZAR,53.1473,synthetic
+2023-06-01,ZAF,South Africa,ZAR,USD/ZAR,54.0694,synthetic
+2023-07-01,ZAF,South Africa,ZAR,USD/ZAR,56.7302,synthetic
+2023-08-01,ZAF,South Africa,ZAR,USD/ZAR,57.8634,synthetic
+2023-09-01,ZAF,South Africa,ZAR,USD/ZAR,56.2222,synthetic
+2023-10-01,ZAF,South Africa,ZAR,USD/ZAR,57.1169,synthetic
+2023-11-01,ZAF,South Africa,ZAR,USD/ZAR,56.6744,synthetic
+2023-12-01,ZAF,South Africa,ZAR,USD/ZAR,55.7307,synthetic
+2024-01-01,ZAF,South Africa,ZAR,USD/ZAR,58.9897,synthetic
+2024-02-01,ZAF,South Africa,ZAR,USD/ZAR,60.4893,synthetic
+2024-03-01,ZAF,South Africa,ZAR,USD/ZAR,61.9465,synthetic
+2024-04-01,ZAF,South Africa,ZAR,USD/ZAR,62.4104,synthetic
+2024-05-01,ZAF,South Africa,ZAR,USD/ZAR,63.1675,synthetic
+2024-06-01,ZAF,South Africa,ZAR,USD/ZAR,63.0298,synthetic
+2024-07-01,ZAF,South Africa,ZAR,USD/ZAR,63.3954,synthetic
+2024-08-01,ZAF,South Africa,ZAR,USD/ZAR,62.8917,synthetic
+2024-09-01,ZAF,South Africa,ZAR,USD/ZAR,62.8264,synthetic
+2024-10-01,ZAF,South Africa,ZAR,USD/ZAR,63.6566,synthetic
+2024-11-01,ZAF,South Africa,ZAR,USD/ZAR,67.1941,synthetic
+2024-12-01,ZAF,South Africa,ZAR,USD/ZAR,65.8792,synthetic
+2025-01-01,ZAF,South Africa,ZAR,USD/ZAR,66.935,synthetic
+2025-02-01,ZAF,South Africa,ZAR,USD/ZAR,64.4769,synthetic
+2025-03-01,ZAF,South Africa,ZAR,USD/ZAR,64.3339,synthetic
+2025-04-01,ZAF,South Africa,ZAR,USD/ZAR,63.9731,synthetic
+2025-05-01,ZAF,South Africa,ZAR,USD/ZAR,63.4511,synthetic
+2025-06-01,ZAF,South Africa,ZAR,USD/ZAR,62.3901,synthetic
+2025-07-01,ZAF,South Africa,ZAR,USD/ZAR,65.5011,synthetic
+2025-08-01,ZAF,South Africa,ZAR,USD/ZAR,65.1947,synthetic
+2025-09-01,ZAF,South Africa,ZAR,USD/ZAR,64.2672,synthetic
+2025-10-01,ZAF,South Africa,ZAR,USD/ZAR,62.7725,synthetic
+2025-11-01,ZAF,South Africa,ZAR,USD/ZAR,60.9253,synthetic
+2025-12-01,ZAF,South Africa,ZAR,USD/ZAR,58.5325,synthetic
+2016-01-01,EGY,Egypt,EGP,USD/EGP,28.5786,synthetic
+2016-02-01,EGY,Egypt,EGP,USD/EGP,30.0071,synthetic
+2016-03-01,EGY,Egypt,EGP,USD/EGP,29.084,synthetic
+2016-04-01,EGY,Egypt,EGP,USD/EGP,29.3318,synthetic
+2016-05-01,EGY,Egypt,EGP,USD/EGP,29.5483,synthetic
+2016-06-01,EGY,Egypt,EGP,USD/EGP,29.4985,synthetic
+2016-07-01,EGY,Egypt,EGP,USD/EGP,30.8774,synthetic
+2016-08-01,EGY,Egypt,EGP,USD/EGP,31.4393,synthetic
+2016-09-01,EGY,Egypt,EGP,USD/EGP,32.4602,synthetic
+2016-10-01,EGY,Egypt,EGP,USD/EGP,32.4321,synthetic
+2016-11-01,EGY,Egypt,EGP,USD/EGP,33.9115,synthetic
+2016-12-01,EGY,Egypt,EGP,USD/EGP,32.996,synthetic
+2017-01-01,EGY,Egypt,EGP,USD/EGP,32.2502,synthetic
+2017-02-01,EGY,Egypt,EGP,USD/EGP,33.3324,synthetic
+2017-03-01,EGY,Egypt,EGP,USD/EGP,32.7164,synthetic
+2017-04-01,EGY,Egypt,EGP,USD/EGP,33.2904,synthetic
+2017-05-01,EGY,Egypt,EGP,USD/EGP,32.7764,synthetic
+2017-06-01,EGY,Egypt,EGP,USD/EGP,32.427,synthetic
+2017-07-01,EGY,Egypt,EGP,USD/EGP,32.7686,synthetic
+2017-08-01,EGY,Egypt,EGP,USD/EGP,31.98,synthetic
+2017-09-01,EGY,Egypt,EGP,USD/EGP,31.364,synthetic
+2017-10-01,EGY,Egypt,EGP,USD/EGP,30.5269,synthetic
+2017-11-01,EGY,Egypt,EGP,USD/EGP,31.2085,synthetic
+2017-12-01,EGY,Egypt,EGP,USD/EGP,31.7264,synthetic
+2018-01-01,EGY,Egypt,EGP,USD/EGP,30.8717,synthetic
+2018-02-01,EGY,Egypt,EGP,USD/EGP,32.5936,synthetic
+2018-03-01,EGY,Egypt,EGP,USD/EGP,31.3759,synthetic
+2018-04-01,EGY,Egypt,EGP,USD/EGP,30.7277,synthetic
+2018-05-01,EGY,Egypt,EGP,USD/EGP,31.8606,synthetic
+2018-06-01,EGY,Egypt,EGP,USD/EGP,30.8651,synthetic
+2018-07-01,EGY,Egypt,EGP,USD/EGP,30.0503,synthetic
+2018-08-01,EGY,Egypt,EGP,USD/EGP,29.7729,synthetic
+2018-09-01,EGY,Egypt,EGP,USD/EGP,29.5985,synthetic
+2018-10-01,EGY,Egypt,EGP,USD/EGP,28.5608,synthetic
+2018-11-01,EGY,Egypt,EGP,USD/EGP,28.923,synthetic
+2018-12-01,EGY,Egypt,EGP,USD/EGP,28.7685,synthetic
+2019-01-01,EGY,Egypt,EGP,USD/EGP,29.3071,synthetic
+2019-02-01,EGY,Egypt,EGP,USD/EGP,30.6586,synthetic
+2019-03-01,EGY,Egypt,EGP,USD/EGP,29.8319,synthetic
+2019-04-01,EGY,Egypt,EGP,USD/EGP,29.566,synthetic
+2019-05-01,EGY,Egypt,EGP,USD/EGP,29.9095,synthetic
+2019-06-01,EGY,Egypt,EGP,USD/EGP,30.3134,synthetic
+2019-07-01,EGY,Egypt,EGP,USD/EGP,29.2941,synthetic
+2019-08-01,EGY,Egypt,EGP,USD/EGP,30.2981,synthetic
+2019-09-01,EGY,Egypt,EGP,USD/EGP,29.6799,synthetic
+2019-10-01,EGY,Egypt,EGP,USD/EGP,29.8875,synthetic
+2019-11-01,EGY,Egypt,EGP,USD/EGP,29.71,synthetic
+2019-12-01,EGY,Egypt,EGP,USD/EGP,30.4239,synthetic
+2020-01-01,EGY,Egypt,EGP,USD/EGP,31.9801,synthetic
+2020-02-01,EGY,Egypt,EGP,USD/EGP,32.6886,synthetic
+2020-03-01,EGY,Egypt,EGP,USD/EGP,34.2893,synthetic
+2020-04-01,EGY,Egypt,EGP,USD/EGP,35.0086,synthetic
+2020-05-01,EGY,Egypt,EGP,USD/EGP,36.3207,synthetic
+2020-06-01,EGY,Egypt,EGP,USD/EGP,37.5656,synthetic
+2020-07-01,EGY,Egypt,EGP,USD/EGP,37.6546,synthetic
+2020-08-01,EGY,Egypt,EGP,USD/EGP,36.7138,synthetic
+2020-09-01,EGY,Egypt,EGP,USD/EGP,35.7444,synthetic
+2020-10-01,EGY,Egypt,EGP,USD/EGP,35.7204,synthetic
+2020-11-01,EGY,Egypt,EGP,USD/EGP,34.6145,synthetic
+2020-12-01,EGY,Egypt,EGP,USD/EGP,33.8113,synthetic
+2021-01-01,EGY,Egypt,EGP,USD/EGP,33.2201,synthetic
+2021-02-01,EGY,Egypt,EGP,USD/EGP,33.9962,synthetic
+2021-03-01,EGY,Egypt,EGP,USD/EGP,33.9935,synthetic
+2021-04-01,EGY,Egypt,EGP,USD/EGP,35.3611,synthetic
+2021-05-01,EGY,Egypt,EGP,USD/EGP,35.5748,synthetic
+2021-06-01,EGY,Egypt,EGP,USD/EGP,34.8164,synthetic
+2021-07-01,EGY,Egypt,EGP,USD/EGP,35.8348,synthetic
+2021-08-01,EGY,Egypt,EGP,USD/EGP,35.2961,synthetic
+2021-09-01,EGY,Egypt,EGP,USD/EGP,37.1644,synthetic
+2021-10-01,EGY,Egypt,EGP,USD/EGP,36.6928,synthetic
+2021-11-01,EGY,Egypt,EGP,USD/EGP,36.7089,synthetic
+2021-12-01,EGY,Egypt,EGP,USD/EGP,37.8301,synthetic
+2022-01-01,EGY,Egypt,EGP,USD/EGP,39.959,synthetic
+2022-02-01,EGY,Egypt,EGP,USD/EGP,42.1044,synthetic
+2022-03-01,EGY,Egypt,EGP,USD/EGP,44.3448,synthetic
+2022-04-01,EGY,Egypt,EGP,USD/EGP,43.2434,synthetic
+2022-05-01,EGY,Egypt,EGP,USD/EGP,45.6504,synthetic
+2022-06-01,EGY,Egypt,EGP,USD/EGP,44.3111,synthetic
+2022-07-01,EGY,Egypt,EGP,USD/EGP,43.5918,synthetic
+2022-08-01,EGY,Egypt,EGP,USD/EGP,44.9389,synthetic
+2022-09-01,EGY,Egypt,EGP,USD/EGP,43.703,synthetic
+2022-10-01,EGY,Egypt,EGP,USD/EGP,44.3718,synthetic
+2022-11-01,EGY,Egypt,EGP,USD/EGP,46.1329,synthetic
+2022-12-01,EGY,Egypt,EGP,USD/EGP,44.7,synthetic
+2023-01-01,EGY,Egypt,EGP,USD/EGP,45.3175,synthetic
+2023-02-01,EGY,Egypt,EGP,USD/EGP,47.2673,synthetic
+2023-03-01,EGY,Egypt,EGP,USD/EGP,49.507,synthetic
+2023-04-01,EGY,Egypt,EGP,USD/EGP,48.3023,synthetic
+2023-05-01,EGY,Egypt,EGP,USD/EGP,50.549,synthetic
+2023-06-01,EGY,Egypt,EGP,USD/EGP,49.2706,synthetic
+2023-07-01,EGY,Egypt,EGP,USD/EGP,48.8573,synthetic
+2023-08-01,EGY,Egypt,EGP,USD/EGP,51.1537,synthetic
+2023-09-01,EGY,Egypt,EGP,USD/EGP,50.6635,synthetic
+2023-10-01,EGY,Egypt,EGP,USD/EGP,50.4757,synthetic
+2023-11-01,EGY,Egypt,EGP,USD/EGP,51.2964,synthetic
+2023-12-01,EGY,Egypt,EGP,USD/EGP,52.3197,synthetic
+2024-01-01,EGY,Egypt,EGP,USD/EGP,50.9126,synthetic
+2024-02-01,EGY,Egypt,EGP,USD/EGP,52.9759,synthetic
+2024-03-01,EGY,Egypt,EGP,USD/EGP,51.1358,synthetic
+2024-04-01,EGY,Egypt,EGP,USD/EGP,50.3966,synthetic
+2024-05-01,EGY,Egypt,EGP,USD/EGP,49.5837,synthetic
+2024-06-01,EGY,Egypt,EGP,USD/EGP,50.1514,synthetic
+2024-07-01,EGY,Egypt,EGP,USD/EGP,50.7357,synthetic
+2024-08-01,EGY,Egypt,EGP,USD/EGP,50.301,synthetic
+2024-09-01,EGY,Egypt,EGP,USD/EGP,50.4554,synthetic
+2024-10-01,EGY,Egypt,EGP,USD/EGP,50.785,synthetic
+2024-11-01,EGY,Egypt,EGP,USD/EGP,50.624,synthetic
+2024-12-01,EGY,Egypt,EGP,USD/EGP,50.8705,synthetic
+2025-01-01,EGY,Egypt,EGP,USD/EGP,50.7935,synthetic
+2025-02-01,EGY,Egypt,EGP,USD/EGP,48.7713,synthetic
+2025-03-01,EGY,Egypt,EGP,USD/EGP,50.031,synthetic
+2025-04-01,EGY,Egypt,EGP,USD/EGP,49.1723,synthetic
+2025-05-01,EGY,Egypt,EGP,USD/EGP,50.4724,synthetic
+2025-06-01,EGY,Egypt,EGP,USD/EGP,51.396,synthetic
+2025-07-01,EGY,Egypt,EGP,USD/EGP,49.7037,synthetic
+2025-08-01,EGY,Egypt,EGP,USD/EGP,47.7617,synthetic
+2025-09-01,EGY,Egypt,EGP,USD/EGP,47.4554,synthetic
+2025-10-01,EGY,Egypt,EGP,USD/EGP,45.7186,synthetic
+2025-11-01,EGY,Egypt,EGP,USD/EGP,45.6325,synthetic
+2025-12-01,EGY,Egypt,EGP,USD/EGP,45.8788,synthetic
+2016-01-01,ETH,Ethiopia,ETB,USD/ETB,11.7251,synthetic
+2016-02-01,ETH,Ethiopia,ETB,USD/ETB,11.4115,synthetic
+2016-03-01,ETH,Ethiopia,ETB,USD/ETB,11.4385,synthetic
+2016-04-01,ETH,Ethiopia,ETB,USD/ETB,12.0103,synthetic
+2016-05-01,ETH,Ethiopia,ETB,USD/ETB,11.727,synthetic
+2016-06-01,ETH,Ethiopia,ETB,USD/ETB,12.2911,synthetic
+2016-07-01,ETH,Ethiopia,ETB,USD/ETB,13.0232,synthetic
+2016-08-01,ETH,Ethiopia,ETB,USD/ETB,12.7923,synthetic
+2016-09-01,ETH,Ethiopia,ETB,USD/ETB,12.544,synthetic
+2016-10-01,ETH,Ethiopia,ETB,USD/ETB,13.0002,synthetic
+2016-11-01,ETH,Ethiopia,ETB,USD/ETB,13.5073,synthetic
+2016-12-01,ETH,Ethiopia,ETB,USD/ETB,13.7805,synthetic
+2017-01-01,ETH,Ethiopia,ETB,USD/ETB,14.1036,synthetic
+2017-02-01,ETH,Ethiopia,ETB,USD/ETB,14.8321,synthetic
+2017-03-01,ETH,Ethiopia,ETB,USD/ETB,15.0437,synthetic
+2017-04-01,ETH,Ethiopia,ETB,USD/ETB,15.3859,synthetic
+2017-05-01,ETH,Ethiopia,ETB,USD/ETB,16.0859,synthetic
+2017-06-01,ETH,Ethiopia,ETB,USD/ETB,15.9104,synthetic
+2017-07-01,ETH,Ethiopia,ETB,USD/ETB,16.3244,synthetic
+2017-08-01,ETH,Ethiopia,ETB,USD/ETB,16.3737,synthetic
+2017-09-01,ETH,Ethiopia,ETB,USD/ETB,16.9096,synthetic
+2017-10-01,ETH,Ethiopia,ETB,USD/ETB,16.8138,synthetic
+2017-11-01,ETH,Ethiopia,ETB,USD/ETB,16.4604,synthetic
+2017-12-01,ETH,Ethiopia,ETB,USD/ETB,15.826,synthetic
+2018-01-01,ETH,Ethiopia,ETB,USD/ETB,15.8494,synthetic
+2018-02-01,ETH,Ethiopia,ETB,USD/ETB,15.3608,synthetic
+2018-03-01,ETH,Ethiopia,ETB,USD/ETB,15.9441,synthetic
+2018-04-01,ETH,Ethiopia,ETB,USD/ETB,15.5483,synthetic
+2018-05-01,ETH,Ethiopia,ETB,USD/ETB,16.3148,synthetic
+2018-06-01,ETH,Ethiopia,ETB,USD/ETB,16.3709,synthetic
+2018-07-01,ETH,Ethiopia,ETB,USD/ETB,16.7457,synthetic
+2018-08-01,ETH,Ethiopia,ETB,USD/ETB,17.6563,synthetic
+2018-09-01,ETH,Ethiopia,ETB,USD/ETB,16.9571,synthetic
+2018-10-01,ETH,Ethiopia,ETB,USD/ETB,16.8396,synthetic
+2018-11-01,ETH,Ethiopia,ETB,USD/ETB,17.5437,synthetic
+2018-12-01,ETH,Ethiopia,ETB,USD/ETB,17.6461,synthetic
+2019-01-01,ETH,Ethiopia,ETB,USD/ETB,18.4241,synthetic
+2019-02-01,ETH,Ethiopia,ETB,USD/ETB,18.8652,synthetic
+2019-03-01,ETH,Ethiopia,ETB,USD/ETB,19.545,synthetic
+2019-04-01,ETH,Ethiopia,ETB,USD/ETB,20.5019,synthetic
+2019-05-01,ETH,Ethiopia,ETB,USD/ETB,21.2271,synthetic
+2019-06-01,ETH,Ethiopia,ETB,USD/ETB,22.0891,synthetic
+2019-07-01,ETH,Ethiopia,ETB,USD/ETB,22.7105,synthetic
+2019-08-01,ETH,Ethiopia,ETB,USD/ETB,22.4066,synthetic
+2019-09-01,ETH,Ethiopia,ETB,USD/ETB,23.3332,synthetic
+2019-10-01,ETH,Ethiopia,ETB,USD/ETB,23.0612,synthetic
+2019-11-01,ETH,Ethiopia,ETB,USD/ETB,23.6593,synthetic
+2019-12-01,ETH,Ethiopia,ETB,USD/ETB,23.7747,synthetic
+2020-01-01,ETH,Ethiopia,ETB,USD/ETB,24.9476,synthetic
+2020-02-01,ETH,Ethiopia,ETB,USD/ETB,25.1367,synthetic
+2020-03-01,ETH,Ethiopia,ETB,USD/ETB,24.9238,synthetic
+2020-04-01,ETH,Ethiopia,ETB,USD/ETB,24.9376,synthetic
+2020-05-01,ETH,Ethiopia,ETB,USD/ETB,25.5712,synthetic
+2020-06-01,ETH,Ethiopia,ETB,USD/ETB,24.7893,synthetic
+2020-07-01,ETH,Ethiopia,ETB,USD/ETB,23.9044,synthetic
+2020-08-01,ETH,Ethiopia,ETB,USD/ETB,23.8413,synthetic
+2020-09-01,ETH,Ethiopia,ETB,USD/ETB,24.2786,synthetic
+2020-10-01,ETH,Ethiopia,ETB,USD/ETB,25.2547,synthetic
+2020-11-01,ETH,Ethiopia,ETB,USD/ETB,26.6296,synthetic
+2020-12-01,ETH,Ethiopia,ETB,USD/ETB,27.026,synthetic
+2021-01-01,ETH,Ethiopia,ETB,USD/ETB,26.0881,synthetic
+2021-02-01,ETH,Ethiopia,ETB,USD/ETB,26.941,synthetic
+2021-03-01,ETH,Ethiopia,ETB,USD/ETB,27.1696,synthetic
+2021-04-01,ETH,Ethiopia,ETB,USD/ETB,27.3052,synthetic
+2021-05-01,ETH,Ethiopia,ETB,USD/ETB,26.6303,synthetic
+2021-06-01,ETH,Ethiopia,ETB,USD/ETB,25.9913,synthetic
+2021-07-01,ETH,Ethiopia,ETB,USD/ETB,26.1675,synthetic
+2021-08-01,ETH,Ethiopia,ETB,USD/ETB,27.4944,synthetic
+2021-09-01,ETH,Ethiopia,ETB,USD/ETB,27.6748,synthetic
+2021-10-01,ETH,Ethiopia,ETB,USD/ETB,26.7393,synthetic
+2021-11-01,ETH,Ethiopia,ETB,USD/ETB,26.1426,synthetic
+2021-12-01,ETH,Ethiopia,ETB,USD/ETB,25.6277,synthetic
+2022-01-01,ETH,Ethiopia,ETB,USD/ETB,25.4216,synthetic
+2022-02-01,ETH,Ethiopia,ETB,USD/ETB,26.6457,synthetic
+2022-03-01,ETH,Ethiopia,ETB,USD/ETB,26.8944,synthetic
+2022-04-01,ETH,Ethiopia,ETB,USD/ETB,25.8384,synthetic
+2022-05-01,ETH,Ethiopia,ETB,USD/ETB,26.6418,synthetic
+2022-06-01,ETH,Ethiopia,ETB,USD/ETB,26.501,synthetic
+2022-07-01,ETH,Ethiopia,ETB,USD/ETB,26.9266,synthetic
+2022-08-01,ETH,Ethiopia,ETB,USD/ETB,28.1791,synthetic
+2022-09-01,ETH,Ethiopia,ETB,USD/ETB,29.4389,synthetic
+2022-10-01,ETH,Ethiopia,ETB,USD/ETB,28.4345,synthetic
+2022-11-01,ETH,Ethiopia,ETB,USD/ETB,28.42,synthetic
+2022-12-01,ETH,Ethiopia,ETB,USD/ETB,29.8798,synthetic
+2023-01-01,ETH,Ethiopia,ETB,USD/ETB,30.4694,synthetic
+2023-02-01,ETH,Ethiopia,ETB,USD/ETB,30.1821,synthetic
+2023-03-01,ETH,Ethiopia,ETB,USD/ETB,31.1286,synthetic
+2023-04-01,ETH,Ethiopia,ETB,USD/ETB,31.304,synthetic
+2023-05-01,ETH,Ethiopia,ETB,USD/ETB,31.7061,synthetic
+2023-06-01,ETH,Ethiopia,ETB,USD/ETB,33.5166,synthetic
+2023-07-01,ETH,Ethiopia,ETB,USD/ETB,33.9718,synthetic
+2023-08-01,ETH,Ethiopia,ETB,USD/ETB,32.952,synthetic
+2023-09-01,ETH,Ethiopia,ETB,USD/ETB,33.2656,synthetic
+2023-10-01,ETH,Ethiopia,ETB,USD/ETB,32.989,synthetic
+2023-11-01,ETH,Ethiopia,ETB,USD/ETB,34.2682,synthetic
+2023-12-01,ETH,Ethiopia,ETB,USD/ETB,33.1464,synthetic
+2024-01-01,ETH,Ethiopia,ETB,USD/ETB,34.784,synthetic
+2024-02-01,ETH,Ethiopia,ETB,USD/ETB,33.6562,synthetic
+2024-03-01,ETH,Ethiopia,ETB,USD/ETB,34.6159,synthetic
+2024-04-01,ETH,Ethiopia,ETB,USD/ETB,36.3729,synthetic
+2024-05-01,ETH,Ethiopia,ETB,USD/ETB,38.1961,synthetic
+2024-06-01,ETH,Ethiopia,ETB,USD/ETB,37.3575,synthetic
+2024-07-01,ETH,Ethiopia,ETB,USD/ETB,38.8564,synthetic
+2024-08-01,ETH,Ethiopia,ETB,USD/ETB,40.3964,synthetic
+2024-09-01,ETH,Ethiopia,ETB,USD/ETB,41.4025,synthetic
+2024-10-01,ETH,Ethiopia,ETB,USD/ETB,41.6814,synthetic
+2024-11-01,ETH,Ethiopia,ETB,USD/ETB,41.1729,synthetic
+2024-12-01,ETH,Ethiopia,ETB,USD/ETB,42.0625,synthetic
+2025-01-01,ETH,Ethiopia,ETB,USD/ETB,42.9427,synthetic
+2025-02-01,ETH,Ethiopia,ETB,USD/ETB,45.2886,synthetic
+2025-03-01,ETH,Ethiopia,ETB,USD/ETB,45.5269,synthetic
+2025-04-01,ETH,Ethiopia,ETB,USD/ETB,45.4529,synthetic
+2025-05-01,ETH,Ethiopia,ETB,USD/ETB,44.2059,synthetic
+2025-06-01,ETH,Ethiopia,ETB,USD/ETB,45.1303,synthetic
+2025-07-01,ETH,Ethiopia,ETB,USD/ETB,43.8577,synthetic
+2025-08-01,ETH,Ethiopia,ETB,USD/ETB,42.5445,synthetic
+2025-09-01,ETH,Ethiopia,ETB,USD/ETB,42.8544,synthetic
+2025-10-01,ETH,Ethiopia,ETB,USD/ETB,41.2272,synthetic
+2025-11-01,ETH,Ethiopia,ETB,USD/ETB,43.5891,synthetic
+2025-12-01,ETH,Ethiopia,ETB,USD/ETB,46.0528,synthetic
+2016-01-01,JOR,Jordan,JOD,USD/JOD,30.711,synthetic
+2016-02-01,JOR,Jordan,JOD,USD/JOD,31.7443,synthetic
+2016-03-01,JOR,Jordan,JOD,USD/JOD,33.2156,synthetic
+2016-04-01,JOR,Jordan,JOD,USD/JOD,32.5965,synthetic
+2016-05-01,JOR,Jordan,JOD,USD/JOD,33.4624,synthetic
+2016-06-01,JOR,Jordan,JOD,USD/JOD,34.9055,synthetic
+2016-07-01,JOR,Jordan,JOD,USD/JOD,35.7981,synthetic
+2016-08-01,JOR,Jordan,JOD,USD/JOD,35.5247,synthetic
+2016-09-01,JOR,Jordan,JOD,USD/JOD,36.1945,synthetic
+2016-10-01,JOR,Jordan,JOD,USD/JOD,36.1368,synthetic
+2016-11-01,JOR,Jordan,JOD,USD/JOD,35.3764,synthetic
+2016-12-01,JOR,Jordan,JOD,USD/JOD,35.0353,synthetic
+2017-01-01,JOR,Jordan,JOD,USD/JOD,34.0516,synthetic
+2017-02-01,JOR,Jordan,JOD,USD/JOD,33.6447,synthetic
+2017-03-01,JOR,Jordan,JOD,USD/JOD,32.7504,synthetic
+2017-04-01,JOR,Jordan,JOD,USD/JOD,34.4383,synthetic
+2017-05-01,JOR,Jordan,JOD,USD/JOD,35.846,synthetic
+2017-06-01,JOR,Jordan,JOD,USD/JOD,37.6655,synthetic
+2017-07-01,JOR,Jordan,JOD,USD/JOD,37.2275,synthetic
+2017-08-01,JOR,Jordan,JOD,USD/JOD,35.7403,synthetic
+2017-09-01,JOR,Jordan,JOD,USD/JOD,34.644,synthetic
+2017-10-01,JOR,Jordan,JOD,USD/JOD,35.5784,synthetic
+2017-11-01,JOR,Jordan,JOD,USD/JOD,34.5911,synthetic
+2017-12-01,JOR,Jordan,JOD,USD/JOD,35.513,synthetic
+2018-01-01,JOR,Jordan,JOD,USD/JOD,37.3711,synthetic
+2018-02-01,JOR,Jordan,JOD,USD/JOD,38.848,synthetic
+2018-03-01,JOR,Jordan,JOD,USD/JOD,40.5228,synthetic
+2018-04-01,JOR,Jordan,JOD,USD/JOD,40.874,synthetic
+2018-05-01,JOR,Jordan,JOD,USD/JOD,43.2324,synthetic
+2018-06-01,JOR,Jordan,JOD,USD/JOD,41.6703,synthetic
+2018-07-01,JOR,Jordan,JOD,USD/JOD,43.5284,synthetic
+2018-08-01,JOR,Jordan,JOD,USD/JOD,43.9387,synthetic
+2018-09-01,JOR,Jordan,JOD,USD/JOD,43.0241,synthetic
+2018-10-01,JOR,Jordan,JOD,USD/JOD,42.095,synthetic
+2018-11-01,JOR,Jordan,JOD,USD/JOD,43.3342,synthetic
+2018-12-01,JOR,Jordan,JOD,USD/JOD,43.0341,synthetic
+2019-01-01,JOR,Jordan,JOD,USD/JOD,44.2304,synthetic
+2019-02-01,JOR,Jordan,JOD,USD/JOD,43.1278,synthetic
+2019-03-01,JOR,Jordan,JOD,USD/JOD,44.5421,synthetic
+2019-04-01,JOR,Jordan,JOD,USD/JOD,45.7548,synthetic
+2019-05-01,JOR,Jordan,JOD,USD/JOD,47.5441,synthetic
+2019-06-01,JOR,Jordan,JOD,USD/JOD,49.044,synthetic
+2019-07-01,JOR,Jordan,JOD,USD/JOD,48.9223,synthetic
+2019-08-01,JOR,Jordan,JOD,USD/JOD,48.3261,synthetic
+2019-09-01,JOR,Jordan,JOD,USD/JOD,48.649,synthetic
+2019-10-01,JOR,Jordan,JOD,USD/JOD,51.1529,synthetic
+2019-11-01,JOR,Jordan,JOD,USD/JOD,50.5588,synthetic
+2019-12-01,JOR,Jordan,JOD,USD/JOD,49.7316,synthetic
+2020-01-01,JOR,Jordan,JOD,USD/JOD,50.1092,synthetic
+2020-02-01,JOR,Jordan,JOD,USD/JOD,49.3897,synthetic
+2020-03-01,JOR,Jordan,JOD,USD/JOD,48.2083,synthetic
+2020-04-01,JOR,Jordan,JOD,USD/JOD,46.5908,synthetic
+2020-05-01,JOR,Jordan,JOD,USD/JOD,47.3788,synthetic
+2020-06-01,JOR,Jordan,JOD,USD/JOD,46.8717,synthetic
+2020-07-01,JOR,Jordan,JOD,USD/JOD,46.7674,synthetic
+2020-08-01,JOR,Jordan,JOD,USD/JOD,48.5893,synthetic
+2020-09-01,JOR,Jordan,JOD,USD/JOD,49.6844,synthetic
+2020-10-01,JOR,Jordan,JOD,USD/JOD,50.6099,synthetic
+2020-11-01,JOR,Jordan,JOD,USD/JOD,50.2652,synthetic
+2020-12-01,JOR,Jordan,JOD,USD/JOD,50.1502,synthetic
+2021-01-01,JOR,Jordan,JOD,USD/JOD,49.8706,synthetic
+2021-02-01,JOR,Jordan,JOD,USD/JOD,49.0171,synthetic
+2021-03-01,JOR,Jordan,JOD,USD/JOD,50.2531,synthetic
+2021-04-01,JOR,Jordan,JOD,USD/JOD,53.168,synthetic
+2021-05-01,JOR,Jordan,JOD,USD/JOD,53.7813,synthetic
+2021-06-01,JOR,Jordan,JOD,USD/JOD,54.8067,synthetic
+2021-07-01,JOR,Jordan,JOD,USD/JOD,57.961,synthetic
+2021-08-01,JOR,Jordan,JOD,USD/JOD,55.8229,synthetic
+2021-09-01,JOR,Jordan,JOD,USD/JOD,56.7613,synthetic
+2021-10-01,JOR,Jordan,JOD,USD/JOD,57.2977,synthetic
+2021-11-01,JOR,Jordan,JOD,USD/JOD,58.8,synthetic
+2021-12-01,JOR,Jordan,JOD,USD/JOD,58.9233,synthetic
+2022-01-01,JOR,Jordan,JOD,USD/JOD,59.5011,synthetic
+2022-02-01,JOR,Jordan,JOD,USD/JOD,57.5866,synthetic
+2022-03-01,JOR,Jordan,JOD,USD/JOD,60.4429,synthetic
+2022-04-01,JOR,Jordan,JOD,USD/JOD,63.0635,synthetic
+2022-05-01,JOR,Jordan,JOD,USD/JOD,64.9818,synthetic
+2022-06-01,JOR,Jordan,JOD,USD/JOD,64.7399,synthetic
+2022-07-01,JOR,Jordan,JOD,USD/JOD,62.2849,synthetic
+2022-08-01,JOR,Jordan,JOD,USD/JOD,62.2226,synthetic
+2022-09-01,JOR,Jordan,JOD,USD/JOD,65.9022,synthetic
+2022-10-01,JOR,Jordan,JOD,USD/JOD,64.6525,synthetic
+2022-11-01,JOR,Jordan,JOD,USD/JOD,65.2968,synthetic
+2022-12-01,JOR,Jordan,JOD,USD/JOD,65.1343,synthetic
+2023-01-01,JOR,Jordan,JOD,USD/JOD,63.8162,synthetic
+2023-02-01,JOR,Jordan,JOD,USD/JOD,63.7808,synthetic
+2023-03-01,JOR,Jordan,JOD,USD/JOD,65.0843,synthetic
+2023-04-01,JOR,Jordan,JOD,USD/JOD,64.5924,synthetic
+2023-05-01,JOR,Jordan,JOD,USD/JOD,63.9824,synthetic
+2023-06-01,JOR,Jordan,JOD,USD/JOD,66.1382,synthetic
+2023-07-01,JOR,Jordan,JOD,USD/JOD,68.7736,synthetic
+2023-08-01,JOR,Jordan,JOD,USD/JOD,66.7264,synthetic
+2023-09-01,JOR,Jordan,JOD,USD/JOD,68.2031,synthetic
+2023-10-01,JOR,Jordan,JOD,USD/JOD,72.265,synthetic
+2023-11-01,JOR,Jordan,JOD,USD/JOD,75.8832,synthetic
+2023-12-01,JOR,Jordan,JOD,USD/JOD,73.5397,synthetic
+2024-01-01,JOR,Jordan,JOD,USD/JOD,74.7234,synthetic
+2024-02-01,JOR,Jordan,JOD,USD/JOD,73.4327,synthetic
+2024-03-01,JOR,Jordan,JOD,USD/JOD,71.6723,synthetic
+2024-04-01,JOR,Jordan,JOD,USD/JOD,74.6091,synthetic
+2024-05-01,JOR,Jordan,JOD,USD/JOD,75.9568,synthetic
+2024-06-01,JOR,Jordan,JOD,USD/JOD,73.1063,synthetic
+2024-07-01,JOR,Jordan,JOD,USD/JOD,71.7741,synthetic
+2024-08-01,JOR,Jordan,JOD,USD/JOD,75.016,synthetic
+2024-09-01,JOR,Jordan,JOD,USD/JOD,73.1599,synthetic
+2024-10-01,JOR,Jordan,JOD,USD/JOD,74.6031,synthetic
+2024-11-01,JOR,Jordan,JOD,USD/JOD,73.489,synthetic
+2024-12-01,JOR,Jordan,JOD,USD/JOD,72.4573,synthetic
+2025-01-01,JOR,Jordan,JOD,USD/JOD,75.4675,synthetic
+2025-02-01,JOR,Jordan,JOD,USD/JOD,74.8054,synthetic
+2025-03-01,JOR,Jordan,JOD,USD/JOD,71.9059,synthetic
+2025-04-01,JOR,Jordan,JOD,USD/JOD,70.4235,synthetic
+2025-05-01,JOR,Jordan,JOD,USD/JOD,70.4286,synthetic
+2025-06-01,JOR,Jordan,JOD,USD/JOD,72.0308,synthetic
+2025-07-01,JOR,Jordan,JOD,USD/JOD,72.4226,synthetic
+2025-08-01,JOR,Jordan,JOD,USD/JOD,72.0103,synthetic
+2025-09-01,JOR,Jordan,JOD,USD/JOD,72.3327,synthetic
+2025-10-01,JOR,Jordan,JOD,USD/JOD,71.6439,synthetic
+2025-11-01,JOR,Jordan,JOD,USD/JOD,70.9386,synthetic
+2025-12-01,JOR,Jordan,JOD,USD/JOD,70.0305,synthetic
+2016-01-01,MAR,Morocco,MAD,USD/MAD,27.2644,synthetic
+2016-02-01,MAR,Morocco,MAD,USD/MAD,27.2097,synthetic
+2016-03-01,MAR,Morocco,MAD,USD/MAD,27.2641,synthetic
+2016-04-01,MAR,Morocco,MAD,USD/MAD,28.5322,synthetic
+2016-05-01,MAR,Morocco,MAD,USD/MAD,30.0747,synthetic
+2016-06-01,MAR,Morocco,MAD,USD/MAD,31.5774,synthetic
+2016-07-01,MAR,Morocco,MAD,USD/MAD,31.941,synthetic
+2016-08-01,MAR,Morocco,MAD,USD/MAD,33.2493,synthetic
+2016-09-01,MAR,Morocco,MAD,USD/MAD,34.0446,synthetic
+2016-10-01,MAR,Morocco,MAD,USD/MAD,33.5102,synthetic
+2016-11-01,MAR,Morocco,MAD,USD/MAD,34.5776,synthetic
+2016-12-01,MAR,Morocco,MAD,USD/MAD,34.8241,synthetic
+2017-01-01,MAR,Morocco,MAD,USD/MAD,36.082,synthetic
+2017-02-01,MAR,Morocco,MAD,USD/MAD,35.1788,synthetic
+2017-03-01,MAR,Morocco,MAD,USD/MAD,36.8015,synthetic
+2017-04-01,MAR,Morocco,MAD,USD/MAD,38.2051,synthetic
+2017-05-01,MAR,Morocco,MAD,USD/MAD,38.3811,synthetic
+2017-06-01,MAR,Morocco,MAD,USD/MAD,38.9555,synthetic
+2017-07-01,MAR,Morocco,MAD,USD/MAD,40.042,synthetic
+2017-08-01,MAR,Morocco,MAD,USD/MAD,38.9915,synthetic
+2017-09-01,MAR,Morocco,MAD,USD/MAD,41.1265,synthetic
+2017-10-01,MAR,Morocco,MAD,USD/MAD,40.6875,synthetic
+2017-11-01,MAR,Morocco,MAD,USD/MAD,40.1234,synthetic
+2017-12-01,MAR,Morocco,MAD,USD/MAD,40.0143,synthetic
+2018-01-01,MAR,Morocco,MAD,USD/MAD,38.5647,synthetic
+2018-02-01,MAR,Morocco,MAD,USD/MAD,38.6546,synthetic
+2018-03-01,MAR,Morocco,MAD,USD/MAD,39.3751,synthetic
+2018-04-01,MAR,Morocco,MAD,USD/MAD,38.5769,synthetic
+2018-05-01,MAR,Morocco,MAD,USD/MAD,37.8386,synthetic
+2018-06-01,MAR,Morocco,MAD,USD/MAD,39.4964,synthetic
+2018-07-01,MAR,Morocco,MAD,USD/MAD,39.1693,synthetic
+2018-08-01,MAR,Morocco,MAD,USD/MAD,38.3004,synthetic
+2018-09-01,MAR,Morocco,MAD,USD/MAD,38.6973,synthetic
+2018-10-01,MAR,Morocco,MAD,USD/MAD,38.1299,synthetic
+2018-11-01,MAR,Morocco,MAD,USD/MAD,39.78,synthetic
+2018-12-01,MAR,Morocco,MAD,USD/MAD,39.6659,synthetic
+2019-01-01,MAR,Morocco,MAD,USD/MAD,40.8597,synthetic
+2019-02-01,MAR,Morocco,MAD,USD/MAD,40.6142,synthetic
+2019-03-01,MAR,Morocco,MAD,USD/MAD,40.0191,synthetic
+2019-04-01,MAR,Morocco,MAD,USD/MAD,41.3773,synthetic
+2019-05-01,MAR,Morocco,MAD,USD/MAD,40.7298,synthetic
+2019-06-01,MAR,Morocco,MAD,USD/MAD,40.9141,synthetic
+2019-07-01,MAR,Morocco,MAD,USD/MAD,40.3093,synthetic
+2019-08-01,MAR,Morocco,MAD,USD/MAD,39.9238,synthetic
+2019-09-01,MAR,Morocco,MAD,USD/MAD,39.52,synthetic
+2019-10-01,MAR,Morocco,MAD,USD/MAD,39.7155,synthetic
+2019-11-01,MAR,Morocco,MAD,USD/MAD,38.1923,synthetic
+2019-12-01,MAR,Morocco,MAD,USD/MAD,39.4057,synthetic
+2020-01-01,MAR,Morocco,MAD,USD/MAD,39.7193,synthetic
+2020-02-01,MAR,Morocco,MAD,USD/MAD,40.8043,synthetic
+2020-03-01,MAR,Morocco,MAD,USD/MAD,41.5534,synthetic
+2020-04-01,MAR,Morocco,MAD,USD/MAD,41.6179,synthetic
+2020-05-01,MAR,Morocco,MAD,USD/MAD,41.5989,synthetic
+2020-06-01,MAR,Morocco,MAD,USD/MAD,41.3166,synthetic
+2020-07-01,MAR,Morocco,MAD,USD/MAD,41.2012,synthetic
+2020-08-01,MAR,Morocco,MAD,USD/MAD,42.3635,synthetic
+2020-09-01,MAR,Morocco,MAD,USD/MAD,41.7519,synthetic
+2020-10-01,MAR,Morocco,MAD,USD/MAD,42.0726,synthetic
+2020-11-01,MAR,Morocco,MAD,USD/MAD,43.7241,synthetic
+2020-12-01,MAR,Morocco,MAD,USD/MAD,44.5114,synthetic
+2021-01-01,MAR,Morocco,MAD,USD/MAD,43.6083,synthetic
+2021-02-01,MAR,Morocco,MAD,USD/MAD,44.3375,synthetic
+2021-03-01,MAR,Morocco,MAD,USD/MAD,45.0966,synthetic
+2021-04-01,MAR,Morocco,MAD,USD/MAD,44.666,synthetic
+2021-05-01,MAR,Morocco,MAD,USD/MAD,45.8484,synthetic
+2021-06-01,MAR,Morocco,MAD,USD/MAD,46.7569,synthetic
+2021-07-01,MAR,Morocco,MAD,USD/MAD,47.4534,synthetic
+2021-08-01,MAR,Morocco,MAD,USD/MAD,48.1175,synthetic
+2021-09-01,MAR,Morocco,MAD,USD/MAD,46.8005,synthetic
+2021-10-01,MAR,Morocco,MAD,USD/MAD,45.5596,synthetic
+2021-11-01,MAR,Morocco,MAD,USD/MAD,46.1123,synthetic
+2021-12-01,MAR,Morocco,MAD,USD/MAD,45.1827,synthetic
+2022-01-01,MAR,Morocco,MAD,USD/MAD,45.5258,synthetic
+2022-02-01,MAR,Morocco,MAD,USD/MAD,45.1243,synthetic
+2022-03-01,MAR,Morocco,MAD,USD/MAD,43.3741,synthetic
+2022-04-01,MAR,Morocco,MAD,USD/MAD,43.8786,synthetic
+2022-05-01,MAR,Morocco,MAD,USD/MAD,43.4676,synthetic
+2022-06-01,MAR,Morocco,MAD,USD/MAD,42.8359,synthetic
+2022-07-01,MAR,Morocco,MAD,USD/MAD,45.3527,synthetic
+2022-08-01,MAR,Morocco,MAD,USD/MAD,45.1611,synthetic
+2022-09-01,MAR,Morocco,MAD,USD/MAD,45.4585,synthetic
+2022-10-01,MAR,Morocco,MAD,USD/MAD,43.8904,synthetic
+2022-11-01,MAR,Morocco,MAD,USD/MAD,42.1735,synthetic
+2022-12-01,MAR,Morocco,MAD,USD/MAD,42.3503,synthetic
+2023-01-01,MAR,Morocco,MAD,USD/MAD,44.3494,synthetic
+2023-02-01,MAR,Morocco,MAD,USD/MAD,43.1652,synthetic
+2023-03-01,MAR,Morocco,MAD,USD/MAD,44.2379,synthetic
+2023-04-01,MAR,Morocco,MAD,USD/MAD,45.2122,synthetic
+2023-05-01,MAR,Morocco,MAD,USD/MAD,46.9653,synthetic
+2023-06-01,MAR,Morocco,MAD,USD/MAD,49.3941,synthetic
+2023-07-01,MAR,Morocco,MAD,USD/MAD,47.9871,synthetic
+2023-08-01,MAR,Morocco,MAD,USD/MAD,46.2042,synthetic
+2023-09-01,MAR,Morocco,MAD,USD/MAD,44.9827,synthetic
+2023-10-01,MAR,Morocco,MAD,USD/MAD,44.8861,synthetic
+2023-11-01,MAR,Morocco,MAD,USD/MAD,45.3337,synthetic
+2023-12-01,MAR,Morocco,MAD,USD/MAD,43.8604,synthetic
+2024-01-01,MAR,Morocco,MAD,USD/MAD,45.7127,synthetic
+2024-02-01,MAR,Morocco,MAD,USD/MAD,47.4715,synthetic
+2024-03-01,MAR,Morocco,MAD,USD/MAD,46.4164,synthetic
+2024-04-01,MAR,Morocco,MAD,USD/MAD,46.8732,synthetic
+2024-05-01,MAR,Morocco,MAD,USD/MAD,46.2994,synthetic
+2024-06-01,MAR,Morocco,MAD,USD/MAD,48.0554,synthetic
+2024-07-01,MAR,Morocco,MAD,USD/MAD,47.095,synthetic
+2024-08-01,MAR,Morocco,MAD,USD/MAD,47.9384,synthetic
+2024-09-01,MAR,Morocco,MAD,USD/MAD,49.1588,synthetic
+2024-10-01,MAR,Morocco,MAD,USD/MAD,49.655,synthetic
+2024-11-01,MAR,Morocco,MAD,USD/MAD,50.4257,synthetic
+2024-12-01,MAR,Morocco,MAD,USD/MAD,50.9527,synthetic
+2025-01-01,MAR,Morocco,MAD,USD/MAD,49.5105,synthetic
+2025-02-01,MAR,Morocco,MAD,USD/MAD,51.7899,synthetic
+2025-03-01,MAR,Morocco,MAD,USD/MAD,50.005,synthetic
+2025-04-01,MAR,Morocco,MAD,USD/MAD,52.8601,synthetic
+2025-05-01,MAR,Morocco,MAD,USD/MAD,55.7339,synthetic
+2025-06-01,MAR,Morocco,MAD,USD/MAD,58.2976,synthetic
+2025-07-01,MAR,Morocco,MAD,USD/MAD,56.1608,synthetic
+2025-08-01,MAR,Morocco,MAD,USD/MAD,57.9269,synthetic
+2025-09-01,MAR,Morocco,MAD,USD/MAD,58.8993,synthetic
+2025-10-01,MAR,Morocco,MAD,USD/MAD,59.7441,synthetic
+2025-11-01,MAR,Morocco,MAD,USD/MAD,58.6183,synthetic
+2025-12-01,MAR,Morocco,MAD,USD/MAD,61.6404,synthetic
+2016-01-01,TUN,Tunisia,TND,USD/TND,22.8534,synthetic
+2016-02-01,TUN,Tunisia,TND,USD/TND,23.6396,synthetic
+2016-03-01,TUN,Tunisia,TND,USD/TND,22.9577,synthetic
+2016-04-01,TUN,Tunisia,TND,USD/TND,23.9126,synthetic
+2016-05-01,TUN,Tunisia,TND,USD/TND,25.2138,synthetic
+2016-06-01,TUN,Tunisia,TND,USD/TND,25.3001,synthetic
+2016-07-01,TUN,Tunisia,TND,USD/TND,25.674,synthetic
+2016-08-01,TUN,Tunisia,TND,USD/TND,24.7195,synthetic
+2016-09-01,TUN,Tunisia,TND,USD/TND,25.4168,synthetic
+2016-10-01,TUN,Tunisia,TND,USD/TND,26.8562,synthetic
+2016-11-01,TUN,Tunisia,TND,USD/TND,26.6596,synthetic
+2016-12-01,TUN,Tunisia,TND,USD/TND,27.133,synthetic
+2017-01-01,TUN,Tunisia,TND,USD/TND,26.165,synthetic
+2017-02-01,TUN,Tunisia,TND,USD/TND,27.6195,synthetic
+2017-03-01,TUN,Tunisia,TND,USD/TND,28.1668,synthetic
+2017-04-01,TUN,Tunisia,TND,USD/TND,27.6284,synthetic
+2017-05-01,TUN,Tunisia,TND,USD/TND,27.9976,synthetic
+2017-06-01,TUN,Tunisia,TND,USD/TND,28.0005,synthetic
+2017-07-01,TUN,Tunisia,TND,USD/TND,28.9876,synthetic
+2017-08-01,TUN,Tunisia,TND,USD/TND,28.5334,synthetic
+2017-09-01,TUN,Tunisia,TND,USD/TND,28.2439,synthetic
+2017-10-01,TUN,Tunisia,TND,USD/TND,29.4489,synthetic
+2017-11-01,TUN,Tunisia,TND,USD/TND,28.7505,synthetic
+2017-12-01,TUN,Tunisia,TND,USD/TND,29.4551,synthetic
+2018-01-01,TUN,Tunisia,TND,USD/TND,30.3399,synthetic
+2018-02-01,TUN,Tunisia,TND,USD/TND,29.8731,synthetic
+2018-03-01,TUN,Tunisia,TND,USD/TND,31.3267,synthetic
+2018-04-01,TUN,Tunisia,TND,USD/TND,32.2728,synthetic
+2018-05-01,TUN,Tunisia,TND,USD/TND,34.1592,synthetic
+2018-06-01,TUN,Tunisia,TND,USD/TND,32.9596,synthetic
+2018-07-01,TUN,Tunisia,TND,USD/TND,32.4759,synthetic
+2018-08-01,TUN,Tunisia,TND,USD/TND,33.8914,synthetic
+2018-09-01,TUN,Tunisia,TND,USD/TND,32.8844,synthetic
+2018-10-01,TUN,Tunisia,TND,USD/TND,33.671,synthetic
+2018-11-01,TUN,Tunisia,TND,USD/TND,32.6744,synthetic
+2018-12-01,TUN,Tunisia,TND,USD/TND,32.924,synthetic
+2019-01-01,TUN,Tunisia,TND,USD/TND,34.8303,synthetic
+2019-02-01,TUN,Tunisia,TND,USD/TND,34.0898,synthetic
+2019-03-01,TUN,Tunisia,TND,USD/TND,33.8101,synthetic
+2019-04-01,TUN,Tunisia,TND,USD/TND,33.9952,synthetic
+2019-05-01,TUN,Tunisia,TND,USD/TND,32.8952,synthetic
+2019-06-01,TUN,Tunisia,TND,USD/TND,32.2414,synthetic
+2019-07-01,TUN,Tunisia,TND,USD/TND,31.2534,synthetic
+2019-08-01,TUN,Tunisia,TND,USD/TND,31.2611,synthetic
+2019-09-01,TUN,Tunisia,TND,USD/TND,30.5879,synthetic
+2019-10-01,TUN,Tunisia,TND,USD/TND,31.173,synthetic
+2019-11-01,TUN,Tunisia,TND,USD/TND,31.4448,synthetic
+2019-12-01,TUN,Tunisia,TND,USD/TND,32.5218,synthetic
+2020-01-01,TUN,Tunisia,TND,USD/TND,32.4803,synthetic
+2020-02-01,TUN,Tunisia,TND,USD/TND,32.8153,synthetic
+2020-03-01,TUN,Tunisia,TND,USD/TND,31.8226,synthetic
+2020-04-01,TUN,Tunisia,TND,USD/TND,30.7368,synthetic
+2020-05-01,TUN,Tunisia,TND,USD/TND,31.0778,synthetic
+2020-06-01,TUN,Tunisia,TND,USD/TND,31.2147,synthetic
+2020-07-01,TUN,Tunisia,TND,USD/TND,31.194,synthetic
+2020-08-01,TUN,Tunisia,TND,USD/TND,31.6582,synthetic
+2020-09-01,TUN,Tunisia,TND,USD/TND,31.8027,synthetic
+2020-10-01,TUN,Tunisia,TND,USD/TND,31.6884,synthetic
+2020-11-01,TUN,Tunisia,TND,USD/TND,32.208,synthetic
+2020-12-01,TUN,Tunisia,TND,USD/TND,33.8727,synthetic
+2021-01-01,TUN,Tunisia,TND,USD/TND,33.6707,synthetic
+2021-02-01,TUN,Tunisia,TND,USD/TND,34.9407,synthetic
+2021-03-01,TUN,Tunisia,TND,USD/TND,34.5364,synthetic
+2021-04-01,TUN,Tunisia,TND,USD/TND,35.1838,synthetic
+2021-05-01,TUN,Tunisia,TND,USD/TND,35.7528,synthetic
+2021-06-01,TUN,Tunisia,TND,USD/TND,34.4751,synthetic
+2021-07-01,TUN,Tunisia,TND,USD/TND,35.9878,synthetic
+2021-08-01,TUN,Tunisia,TND,USD/TND,37.6771,synthetic
+2021-09-01,TUN,Tunisia,TND,USD/TND,38.8664,synthetic
+2021-10-01,TUN,Tunisia,TND,USD/TND,37.6642,synthetic
+2021-11-01,TUN,Tunisia,TND,USD/TND,39.3802,synthetic
+2021-12-01,TUN,Tunisia,TND,USD/TND,39.0034,synthetic
+2022-01-01,TUN,Tunisia,TND,USD/TND,38.8549,synthetic
+2022-02-01,TUN,Tunisia,TND,USD/TND,38.7595,synthetic
+2022-03-01,TUN,Tunisia,TND,USD/TND,38.6697,synthetic
+2022-04-01,TUN,Tunisia,TND,USD/TND,38.0541,synthetic
+2022-05-01,TUN,Tunisia,TND,USD/TND,36.6645,synthetic
+2022-06-01,TUN,Tunisia,TND,USD/TND,37.6113,synthetic
+2022-07-01,TUN,Tunisia,TND,USD/TND,38.1975,synthetic
+2022-08-01,TUN,Tunisia,TND,USD/TND,37.5556,synthetic
+2022-09-01,TUN,Tunisia,TND,USD/TND,38.2662,synthetic
+2022-10-01,TUN,Tunisia,TND,USD/TND,38.6121,synthetic
+2022-11-01,TUN,Tunisia,TND,USD/TND,37.6681,synthetic
+2022-12-01,TUN,Tunisia,TND,USD/TND,39.0607,synthetic
+2023-01-01,TUN,Tunisia,TND,USD/TND,41.3939,synthetic
+2023-02-01,TUN,Tunisia,TND,USD/TND,40.5641,synthetic
+2023-03-01,TUN,Tunisia,TND,USD/TND,41.6528,synthetic
+2023-04-01,TUN,Tunisia,TND,USD/TND,41.1911,synthetic
+2023-05-01,TUN,Tunisia,TND,USD/TND,39.6835,synthetic
+2023-06-01,TUN,Tunisia,TND,USD/TND,40.0703,synthetic
+2023-07-01,TUN,Tunisia,TND,USD/TND,42.4159,synthetic
+2023-08-01,TUN,Tunisia,TND,USD/TND,41.2361,synthetic
+2023-09-01,TUN,Tunisia,TND,USD/TND,41.2068,synthetic
+2023-10-01,TUN,Tunisia,TND,USD/TND,42.2854,synthetic
+2023-11-01,TUN,Tunisia,TND,USD/TND,42.9716,synthetic
+2023-12-01,TUN,Tunisia,TND,USD/TND,44.8227,synthetic
+2024-01-01,TUN,Tunisia,TND,USD/TND,45.0741,synthetic
+2024-02-01,TUN,Tunisia,TND,USD/TND,43.7656,synthetic
+2024-03-01,TUN,Tunisia,TND,USD/TND,44.0348,synthetic
+2024-04-01,TUN,Tunisia,TND,USD/TND,45.4498,synthetic
+2024-05-01,TUN,Tunisia,TND,USD/TND,46.9764,synthetic
+2024-06-01,TUN,Tunisia,TND,USD/TND,48.1715,synthetic
+2024-07-01,TUN,Tunisia,TND,USD/TND,49.3423,synthetic
+2024-08-01,TUN,Tunisia,TND,USD/TND,51.7429,synthetic
+2024-09-01,TUN,Tunisia,TND,USD/TND,53.275,synthetic
+2024-10-01,TUN,Tunisia,TND,USD/TND,54.991,synthetic
+2024-11-01,TUN,Tunisia,TND,USD/TND,57.7405,synthetic
+2024-12-01,TUN,Tunisia,TND,USD/TND,61.0659,synthetic
+2025-01-01,TUN,Tunisia,TND,USD/TND,60.6829,synthetic
+2025-02-01,TUN,Tunisia,TND,USD/TND,62.1571,synthetic
+2025-03-01,TUN,Tunisia,TND,USD/TND,61.864,synthetic
+2025-04-01,TUN,Tunisia,TND,USD/TND,62.4989,synthetic
+2025-05-01,TUN,Tunisia,TND,USD/TND,61.1389,synthetic
+2025-06-01,TUN,Tunisia,TND,USD/TND,62.1207,synthetic
+2025-07-01,TUN,Tunisia,TND,USD/TND,64.6344,synthetic
+2025-08-01,TUN,Tunisia,TND,USD/TND,68.1932,synthetic
+2025-09-01,TUN,Tunisia,TND,USD/TND,68.4955,synthetic
+2025-10-01,TUN,Tunisia,TND,USD/TND,71.0798,synthetic
+2025-11-01,TUN,Tunisia,TND,USD/TND,73.9311,synthetic
+2025-12-01,TUN,Tunisia,TND,USD/TND,71.9134,synthetic
